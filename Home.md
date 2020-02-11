@@ -1,7 +1,7 @@
 **Nombre del grupo:** Los Patrones
 
 **Integrantes:**
-* Laura Andrea Cortes Fernandez - 
+* Laura Andrea Cortes Fernandez - la.cortes10@uniandes.edu.co
 * Jaime Alberto Fernandez Garcia - 
 * Camilo Javier Gomez Beltran - 
 * Fabian Laverde - jf.laverde@uniandes.edu.co 
