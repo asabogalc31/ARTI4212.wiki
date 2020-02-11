@@ -10,7 +10,7 @@
 <h1>Contenido</h1>
 <ul>
     <li><a href="">Home</a></li>
-    <li><a href="">Stakeholders</a></li>
+    <li><a href="https://bit.ly/2H9QDtC">Stakeholders</a></li>
     <li><a href="https://bit.ly/39sxb7F">Motivadores de negocio</a></li>
     <li><a href="">Restricciones de negocio y tecnología</a></li>
     <li><a href="">Arquitectura AS-IS</a>
