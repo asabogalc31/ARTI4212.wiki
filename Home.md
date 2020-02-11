@@ -9,10 +9,10 @@
 
 <h1>Contenido</h1>
 <ul>
-    <li><a href="">Home</a></li>
+    <li><a href="https://bit.ly/37eQlw7">Home</a></li>
     <li><a href="https://bit.ly/2H9QDtC">Stakeholders</a></li>
     <li><a href="https://bit.ly/39sxb7F">Motivadores de negocio</a></li>
-    <li><a href="">Restricciones de negocio y tecnología</a></li>
+    <li><a href="https://bit.ly/2Sev0yI">Restricciones de negocio y tecnología</a></li>
     <li><a href="">Arquitectura AS-IS</a>
         <ul>
             <li><a href="">Vista de procesos</a></li>
