@@ -3,6 +3,9 @@
     <li><a href="https://bit.ly/37eQlw7">Home</a></li>
     <li><a href="https://bit.ly/2H9QDtC">Stakeholders</a></li>
     <li><a href="https://bit.ly/39sxb7F">Motivadores de negocio</a></li>
+        <ul>
+            <li><a href="https://bit.ly/31SBkit">Puntos de dolor</a></li>
+        </ul>
     <li><a href="https://bit.ly/2Sev0yI">Restricciones de negocio y tecnología</a></li>
     <li><a href="">Arquitectura AS-IS</a>
         <ul>
