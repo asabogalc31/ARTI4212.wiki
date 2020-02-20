@@ -2,7 +2,7 @@
 
 **Integrantes:**
 * Laura Andrea Cortes Fernandez - la.cortes10@uniandes.edu.co
-* Jaime Alberto Fernandez Garcia - 
+* Jaime Alberto Fernandez Garcia - ja.fernandezg@uniandes.edu.co
 * Camilo Javier Gomez Beltran - 
 * Fabian Laverde - jf.laverde@uniandes.edu.co 
 * Alejandra Sabogal - ja.sabogal@uniandes.edu.co 
