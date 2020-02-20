@@ -156,8 +156,8 @@
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
-  <td><b>Definido por:</b>Unidad de Tesorería</td>
-  <td colspan="3"></td>
+  <td><b>Definido por:</b></td>
+  <td colspan="3">Unidad de Tesorería</td>
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
