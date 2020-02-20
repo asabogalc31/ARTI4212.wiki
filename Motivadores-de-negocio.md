@@ -156,16 +156,16 @@
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
-  <td><b>Definido por:</b></td>
+  <td><b>Definido por:</b>Unidad de Tesorería</td>
   <td colspan="3"></td>
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Unidad de tecnología</td>
  </tr> 
  <tr>
   <td><b>Ubicación en el portafolio del negocio:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Tesorería</td>
  </tr>
 </table>
 
