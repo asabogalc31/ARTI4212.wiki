@@ -62,14 +62,14 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td></td>
-  <td colspan="4"></td>
+  <td>Incrementar la cantidad de cursos en modalidad Blended a nivel nacional e internacional</td>
+  <td colspan="4">Migración del 5% de los programas de Maestría mediante la incorporación de cursos en la modalidad Blended</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5"></td>
+  <td colspan="5">Migración del 5% de los programas de Maestría en un periodo de dos años</td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
@@ -78,36 +78,36 @@
  </tr>
  <tr>
   <td><b>Ninguno</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">0%</td>
+  <td colspan="2">1%</td>
  </tr>
  <tr>
   <td><b>Bajo</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">1.1%</td>
+  <td colspan="2">2%</td>
  </tr>
  <tr>
   <td><b>Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">2.1%</td>
+  <td colspan="2">3%</td>
  </tr>
  <tr>
   <td><b>Muy Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">3.1%</td>
+  <td colspan="2">5%</td>
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
   <td><b>Definido por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Rectoría</td>
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Director de cada programa académico</td>
  </tr> 
  <tr>
   <td><b>Ubicación en el portafolio del negocio:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Maestría</td>
  </tr>
 </table>
 
@@ -120,14 +120,14 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td></td>
-  <td colspan="4"></td>
+  <td>Permitir el pago de matrículas y eventos de forma electrónica desde los sitios web puestos a disposición por la Universidad</td>
+  <td colspan="4">Habilitación para que el 100% de las transacciones puedan ser realizadas mediante los esquemas de pago en línea</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5"></td>
+  <td colspan="5">Habilitación del 100% de las transacciones para el pago de eventos y/o matrículas durante el tiempo en que los pagos estén activos</td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
@@ -136,23 +136,23 @@
  </tr>
  <tr>
   <td><b>Ninguno</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">0%</td>
+  <td colspan="2">25%</td>
  </tr>
  <tr>
   <td><b>Bajo</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">26%</td>
+  <td colspan="2">50%</td>
  </tr>
  <tr>
   <td><b>Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">51%</td>
+  <td colspan="2">75%</td>
  </tr>
  <tr>
   <td><b>Muy Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">76%</td>
+  <td colspan="2">100%</td>
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
