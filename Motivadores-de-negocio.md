@@ -177,14 +177,14 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td></td>
-  <td colspan="4"></td>
+  <td>Reducir los costos de operación de la Unidad de Tecnología.</td>
+  <td colspan="4">Diminución del OPEX en un 5% por medio de la automatización de la administración y despliegue de contenidos web.</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5"></td>
+  <td colspan="5">Disminución porcentual del OPEX de la Unidad Tecnológica</td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
@@ -193,36 +193,36 @@
  </tr>
  <tr>
   <td><b>Ninguno</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">0%</td>
+  <td colspan="2">0.5%</td>
  </tr>
  <tr>
   <td><b>Bajo</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">0.5%</td>
+  <td colspan="2">2%</td>
  </tr>
  <tr>
   <td><b>Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">2%</td>
+  <td colspan="2">3.5%</td>
  </tr>
  <tr>
   <td><b>Muy Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">3.5%</td>
+  <td colspan="2">5%</td>
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
   <td><b>Definido por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Rector</td>
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Jefe de la Unidad de Tecnología</td>
  </tr> 
  <tr>
   <td><b>Ubicación en el portafolio del negocio:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Procesos Administrativos</td>
  </tr>
 </table>
 
