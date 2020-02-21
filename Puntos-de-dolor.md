@@ -57,15 +57,15 @@
   <td colspan="2"><b>Descripción del punto de dolor</b></td>
  </tr>
  <tr>
-  <td colspan="2"></td>
+  <td colspan="2">Al reducir los costos automatizando los despliegues de contenido web incrementa el ingreso operacional</td>
  </tr>
  <tr>
   <td><b>Motivador de negocio asociado:</b></td>
-  <td></td>
+  <td>Reducir los costos de operación de la Unidad de Tecnología.</td>
  </tr>
  <tr>
   <td><b>Tipo de punto de dolor:</b></td>
-  <td></td>
+  <td>Oportunidad</td>
  </tr>
 </table>
 </br>
