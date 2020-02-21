@@ -184,7 +184,7 @@
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5">Disminución del OPEX de la Unidad Tecnológica en un 5% dentro de los siguientres tres años.</td>
+  <td colspan="5">Disminución del OPEX de la Unidad Tecnológica en un 5% dentro de los siguientes tres años.</td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
