@@ -171,6 +171,7 @@
 
 <br>
 <br>
+
 <table>
  <tr>
   <td><b>Nombre del motivador del negocio</b></td>
@@ -234,14 +235,14 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td></td>
-  <td colspan="4"></td>
+  <td>Minimizar la deserción de estudiantes en pregrado</td>
+  <td colspan="4">Reducir el número de deserción estudiantil en un 10% mediante la realización de análisis predictivos que permitan asegurar una estrategia a nivel institucional para asegurar el éxito de los estudiantes </td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5"></td>
+  <td colspan="5">Reducción del riesgo de deserción de los estudiantes de pregrado en un 10% en un año </td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
@@ -250,36 +251,36 @@
  </tr>
  <tr>
   <td><b>Ninguno</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">0%</td>
+  <td colspan="2">3%</td>
  </tr>
  <tr>
   <td><b>Bajo</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">3%</td>
+  <td colspan="2">6%</td>
  </tr>
  <tr>
   <td><b>Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">6%</td>
+  <td colspan="2">9%</td>
  </tr>
  <tr>
   <td><b>Muy Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">9%</td>
+  <td colspan="2">10%</td>
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
   <td><b>Definido por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Director de cada programa académico</td>
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Director de cada programa académico</td>
  </tr> 
  <tr>
   <td><b>Ubicación en el portafolio del negocio:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Pregrado</td>
  </tr>
 </table>
 
