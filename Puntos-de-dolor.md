@@ -21,7 +21,7 @@
   <td colspan="2"><b>Descripción del punto de dolor</b></td>
  </tr>
  <tr>
-  <td colspan="2">El incremento de los cursos virtuales en plataformas está disminuyendo la cantidad de estudiantes que están interesados en educación formal, esto incluye: tiempos de desplazamiento, recibir clases al ritmo del profesor, </td>
+  <td colspan="2">El incremento de los cursos virtuales en plataformas, está disminuyendo la cantidad de estudiantes que están interesados en educación formal, esto puede ser debido a: tiempos de desplazamiento al sitio donde reciben las clases, recibir clases al ritmo del profesor, imposibilidad de ver lo visto en el curso debido a que no se encuentra ni grabado ni publicado en una plataforma.</td>
  </tr>
  <tr>
   <td><b>Motivador de negocio asociado:</b></td>
