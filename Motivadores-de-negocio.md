@@ -351,14 +351,14 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td></td>
-  <td colspan="4"></td>
+  <td>Incrementar el manejo de documentos digitales</td>
+  <td colspan="4">Reducción del uso de papel en un 30% mediante la digitalización del repositorio documental.</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5"></td>
+  <td colspan="5">Disminuir los archivos físicos en un 30% durante el siguiente año.</td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
@@ -367,23 +367,23 @@
  </tr>
  <tr>
   <td><b>Ninguno</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">0%</td>
+  <td colspan="2">2%</td>
  </tr>
  <tr>
   <td><b>Bajo</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">2%</td>
+  <td colspan="2">10%</td>
  </tr>
  <tr>
   <td><b>Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">10%</td>
+  <td colspan="2">20%</td>
  </tr>
  <tr>
   <td><b>Muy Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">20%</td>
+  <td colspan="2">30%</td>
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
@@ -392,7 +392,7 @@
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Unidad de tecnología</td>
  </tr> 
  <tr>
   <td><b>Ubicación en el portafolio del negocio:</b></td>
