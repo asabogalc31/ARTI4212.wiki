@@ -62,8 +62,8 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Incrementar la cantidad de cursos en modalidad Blended a nivel nacional e internacional</td>
-  <td colspan="4">Migración del 5% de los programas de Maestría mediante la incorporación de cursos en la modalidad Blended</td>
+  <td>Incrementar la cantidad de cursos en virtuales disponibles en la universidad</td>
+  <td colspan="4">Migración del 5% de los programas de Maestría mediante la incorporación de cursos virtuales</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
