@@ -293,14 +293,14 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td></td>
-  <td colspan="4"></td>
+  <td>Permitir la publicación de artículos de investigación en Scienti y generación de certificaciones de manera automática.</td>
+  <td colspan="4">Reducción en los tiempos de certificaciones para aumentar la capacidad operativa.</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5"></td>
+  <td colspan="5">Ahorro hasta en un 50% del tiempo operativo del áre encargada de generación de certificados de investigadores y grupos.</td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
@@ -314,31 +314,31 @@
  </tr>
  <tr>
   <td><b>Bajo</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">0%</td>
+  <td colspan="2">20%</td>
  </tr>
  <tr>
   <td><b>Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">20%</td>
+  <td colspan="2">40%</td>
  </tr>
  <tr>
   <td><b>Muy Fuerte</b></td>
-  <td colspan="2"></td>
-  <td colspan="2"></td>
+  <td colspan="2">40%</td>
+  <td colspan="2">70%</td>
  </tr>
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
   <td><b>Definido por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Area generadora de certificados</td>
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Unidad de tecnología</td>
  </tr> 
  <tr>
   <td><b>Ubicación en el portafolio del negocio:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Maestrías y Doctorados</td>
  </tr>
 </table>
 
