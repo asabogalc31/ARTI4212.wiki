@@ -121,7 +121,7 @@
  </tr>
  <tr>
   <td>Permitir el pago de matrículas y eventos de forma electrónica desde los sitios web puestos a disposición por la Universidad</td>
-  <td colspan="4">Habilitación para que el 100% de las transacciones puedan ser realizadas mediante los esquemas de pago en línea</td>
+  <td colspan="4">Recepción del 100% de las transacciones mediante los esquemas de pago en línea</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
