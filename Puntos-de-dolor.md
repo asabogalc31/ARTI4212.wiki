@@ -21,15 +21,15 @@
   <td colspan="2"><b>Descripción del punto de dolor</b></td>
  </tr>
  <tr>
-  <td colspan="2"></td>
+  <td colspan="2">El incremento de los cursos virtuales en plataformas está disminuyendo la cantidad de estudiantes que están interesados en educación formal, esto incluye: tiempos de desplazamiento, recibir clases al ritmo del profesor, </td>
  </tr>
  <tr>
   <td><b>Motivador de negocio asociado:</b></td>
-  <td></td>
+  <td>Incrementar la cantidad de cursos en modalidad Blended a nivel nacional e internacional</td>
  </tr>
  <tr>
   <td><b>Tipo de punto de dolor:</b></td>
-  <td></td>
+  <td>Oportunidad</td>
  </tr>
 </table>
 </br>
