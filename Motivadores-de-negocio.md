@@ -388,7 +388,7 @@
  <tr>
   <td rowspan="3"><b>Asociación del motivador con el negocio</b></td>
   <td><b>Definido por:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Rectoría</td>
  </tr>
  <tr>
   <td><b>Ejecutado por:</b></td>
@@ -396,7 +396,7 @@
  </tr> 
  <tr>
   <td><b>Ubicación en el portafolio del negocio:</b></td>
-  <td colspan="3"></td>
+  <td colspan="3">Unidades administrativas</td>
  </tr>
 </table>
 
