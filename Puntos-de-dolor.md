@@ -39,15 +39,15 @@
   <td colspan="2"><b>Descripción del punto de dolor</b></td>
  </tr>
  <tr>
-  <td colspan="2"></td>
+  <td colspan="2">El proceso de verificación de los pagos de matrículas de estudiantes implica actividades operativas y gasto inoficioso de tiempo lo cuál impacta directamente al área encargada de suministrar información a las diferemtes áreas para habilitación de servicios a los estudiantes.</td>
  </tr>
  <tr>
   <td><b>Motivador de negocio asociado:</b></td>
-  <td></td>
+  <td>Permitir el pago de matrículas y eventos de forma electrónica desde los sitios web puestos a disposición por la Universidad</td>
  </tr>
  <tr>
   <td><b>Tipo de punto de dolor:</b></td>
-  <td></td>
+  <td>Problema</td>
  </tr>
 </table>
 </br>
