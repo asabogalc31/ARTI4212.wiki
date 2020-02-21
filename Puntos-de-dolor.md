@@ -10,7 +10,7 @@
   <td></td>
  </tr>
  <tr>
-  <td><b>Tipo de punto de dolor:</b>Desafío</td>
+  <td><b>Tipo de punto de dolor:</b> Desafío</td>
   <td></td>
  </tr>
 </table>
