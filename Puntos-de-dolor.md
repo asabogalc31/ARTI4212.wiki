@@ -6,7 +6,7 @@
   <td colspan="2">La oferta de profesionales preparados para dirigir cursos de educación superior es limitada en las diferentes regiones del país, por lo que esto sería crítico para diferenciarse de las demás universidades.</td>
  </tr>
  <tr>
-  <td><b>Motivador de negocio asociado:</b>Incrementar la presencia de la universidad en otras regiones de Colombia, así como en países cercanos en Latinoamérica</td>
+  <td><b>Motivador de negocio asociado:</b> Incrementar la presencia de la universidad en otras regiones de Colombia, así como en países cercanos en Latinoamérica</td>
   <td></td>
  </tr>
  <tr>
