@@ -93,15 +93,15 @@
   <td colspan="2"><b>Descripción del punto de dolor</b></td>
  </tr>
  <tr>
-  <td colspan="2"></td>
+  <td colspan="2">El proceso manual de comparación de información entre Scienti y Sócrates ha desbordado la capacidad de la unidad encargada y requiere una revisión urgente.</td>
  </tr>
  <tr>
   <td><b>Motivador de negocio asociado:</b></td>
-  <td></td>
+  <td>Permitir la publicación de artículos de investigación en Scienti y generación de certificaciones de manera automática.</td>
  </tr>
  <tr>
   <td><b>Tipo de punto de dolor:</b></td>
-  <td></td>
+  <td>Desafío</td>
  </tr>
 </table>
 </br>
