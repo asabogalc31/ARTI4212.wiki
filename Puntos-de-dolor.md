@@ -75,15 +75,15 @@
   <td colspan="2"><b>Descripción del punto de dolor</b></td>
  </tr>
  <tr>
-  <td colspan="2"></td>
+  <td colspan="2">Para la institución educativa la deserción estudiantil es uno de los grandes problemas dado que uno de sus objetivos es que los estudiantes logren obtener el título y en el menor tiempo posible</td>
  </tr>
  <tr>
   <td><b>Motivador de negocio asociado:</b></td>
-  <td></td>
+  <td>Minimizar la deserción de estudiantes en pregrado</td>
  </tr>
  <tr>
   <td><b>Tipo de punto de dolor:</b></td>
-  <td></td>
+  <td>Problema</td>
  </tr>
 </table>
 </br>
@@ -111,15 +111,15 @@
   <td colspan="2"><b>Descripción del punto de dolor</b></td>
  </tr>
  <tr>
-  <td colspan="2"></td>
+  <td colspan="2">El uso inadecuado de los recursos genera gastos adicionales, poca eficiencia en los procesos y va en contra de las políticas de contribución con el medio ambiente.</td>
  </tr>
  <tr>
   <td><b>Motivador de negocio asociado:</b></td>
-  <td></td>
+  <td>Incrementar el manejo de documentos digitales</td>
  </tr>
  <tr>
   <td><b>Tipo de punto de dolor:</b></td>
-  <td></td>
+  <td>Oportunidad</td>
  </tr>
 </table>
 </br>
