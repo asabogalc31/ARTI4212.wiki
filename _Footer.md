@@ -1,18 +1,15 @@
-csdfsdfasdfasdfsa
-![](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
+Proceso de Inscripción
+![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
 
-dsdsdsadasdasd
-s
 
-sadsdsa
-<ol>
-    <li>![](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)</li>
-    <li> 
-        <ul>
-            <li></li>
-        </ul>
-   </li>
-    <li></li>
-    <li></li>
-    <li></li>
-</ol>
+Proceso de Matrícula
+![Proceso de matrícula](https://github.com/cajagobe/images/blob/master/Matricula.PNG)
+
+Proceso de Investigación
+![Proceso de investigación](https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG)
+
+Proceso de Contratación
+![Proceso de Contratación](https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n.PNG)
+
+Proceso de contratación 
+![Proceso de contratación (personal de apoyo)](https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n%20(Personal%20apoyo%20acad%C3%A9mico).PNG)
