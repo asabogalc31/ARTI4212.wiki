@@ -1,6 +1,5 @@
-## Contenido
 <ol>
-    <li>![](Inscripción.PNG)</li>
+    <li>![](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)</li>
     <li> 
         <ul>
             <li></li>
