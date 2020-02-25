@@ -1,5 +1,4 @@
-<html>
-	<body>
+
 		<div>
 			<div>
 				<h1>Procesos</h1>
@@ -9,5 +8,3 @@
 			</div>
 			
 		</div>
-	</body>
-</html>
