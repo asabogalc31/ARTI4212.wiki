@@ -1,7 +1,6 @@
 <html>
     <head>
-        <title>Hyperblog 2.0 es un blog del futuro</title>
-        <link rel="stylesheet" href="css/estilos.css" />
+        <title></title>
     </head>
     <body>
         <div id="container">
