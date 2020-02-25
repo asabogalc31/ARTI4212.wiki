@@ -8,6 +8,10 @@
 				<img
 					src="https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG">
 			</div>
+<div>
+				<h4>Proceso de Matrícula</h4>
+				<img src="https://github.com/cajagobe/images/blob/master/Matricula.PNG">
+			</div>
 </div>
 	</body>
 </html>
