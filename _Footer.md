@@ -1,7 +1,7 @@
 <html>
     <body>
      <tr>
-<td>                <h3>Proceso de Inscripción</h3></td>
+               <h3>Proceso de Inscripción</h3>
       <td>
                 ![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
       </td>
@@ -9,19 +9,6 @@
      </tr>
 
 
-        <div id="container">
-            <div id="post">
-                <h1>Procesos</h1>
-                <h3>Proceso de Inscripción</h3>
-                ![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
-                <p>Edgar Barragán</p>
-                <p>@luiscarlos</p>
-                <p>Gabriel Silva</p>
-            </div>
-            <div id="footer">
-              Hecho con amor en Platzi &lt;3
-            </div>
-        </div>
     </body>
 </html>
 
