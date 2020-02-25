@@ -4,7 +4,7 @@
             <div id="post">
                 <h1>Procesos</h1>
                 <h3>Proceso de Inscripción</h3>
-                <p>![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)</p>
+                ![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
                 <p>Edgar Barragán</p>
                 <p>@luiscarlos</p>
                 <p>Gabriel Silva</p>
