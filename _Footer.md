@@ -1,7 +1,6 @@
 Proceso de Inscripción
 ![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
 
-
 Proceso de Matrícula
 ![Proceso de matrícula](https://github.com/cajagobe/images/blob/master/Matricula.PNG)
 
