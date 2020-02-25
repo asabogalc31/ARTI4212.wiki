@@ -4,11 +4,6 @@
     </head>
     <body>
         <div id="container">
-            <div id="cabecera">
-                <img id="logo" src="imagenes/dragon.png" />
-                Hyperblog
-                <span id="tagline">Tu blog de confianza</span>
-            </div>
             <div id="post">
                 <h1>Procesos</h1>
                 <p>Edgar Barragán</p>
