@@ -1,7 +1,4 @@
 <html>
-    <head>
-        <title></title>
-    </head>
     <body>
         <div id="container">
             <div id="post">
