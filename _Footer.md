@@ -1,12 +1,13 @@
+<!DOCTYPE html>
 <html>
     <body>
-     <tr>
+    
                <h3>Proceso de Inscripción</h3>
-      <td>
-                ![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
-      </td>
      
-     </tr>
+                ![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
+     
+     
+   
 
 
     </body>
