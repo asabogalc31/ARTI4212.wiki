@@ -22,6 +22,11 @@
 				<img
 					src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
 			</div>
+<div>
+				<h4>Proceso de Contratación</h4>
+				<img
+					src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n.PNG">
+			</div>
 </div>
 	</body>
 </html>
