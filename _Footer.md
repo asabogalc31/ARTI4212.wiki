@@ -1,5 +1,9 @@
 <html>
     <body>
+
+<h1>Procesos</h1>
+                <h3>Proceso de Inscripción</h3>
+                ![Proceso de inscripción](https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG)
         <div id="container">
             <div id="post">
                 <h1>Procesos</h1>
