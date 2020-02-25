@@ -10,7 +10,7 @@
     <li><a href="https://bit.ly/2Sev0yI">Restricciones de negocio y tecnología</a></li>
     <li><a href="">Arquitectura AS-IS</a>
         <ul>
-            <li><a href="https://github.com/asabogalc31/ARTI4212/wiki/Prueba">Vista de procesos</a></li>
+            <li><a href="">Vista de procesos</a></li>
             <li><a href="">Vista de aplicaciones</a></li>
             <li><a href="">Vista de información</a></li>
             <li><a href="">Vista de integración</a></li>
