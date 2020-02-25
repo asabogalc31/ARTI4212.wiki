@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <body>
-    <h3>Proceso de Inscripción</h3>
+    <h1>Procesos</h1>
     <h4>Proceso de inscripción</h4>
     <img src="https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG" alt="Fork me on GitHub"></a>
                
