@@ -1,1 +1,32 @@
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.imagen.com.mx%2Fassets%2Fimg%2Fimagen_share.png&imgrefurl=https%3A%2F%2Fwww.imagen.com.mx%2F&tbnid=YDbjP63b97DYYM&vet=12ahUKEwjG_e-Z1evnAhUSk1kKHV62CZwQMygAegUIARC8Ag..i&docid=UrrsNi_jHSaNSM&w=1200&h=630&q=imagen&ved=2ahUKEwjG_e-Z1evnAhUSk1kKHV62CZwQMygAegUIARC8Ag)
+<div>
+    <div>
+        <h1>Procesos</h1>
+        <h4>Proceso de Inscripción</h4>
+        <img src="https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG">
+    </div>
+
+<div>
+				<h4>Proceso de Matrícula</h4>
+				<img src="https://github.com/cajagobe/images/blob/master/Matricula.PNG">
+			</div>
+<div>
+				<h4>Proceso de Investigación</h4>
+				<img
+					src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
+			</div>
+<div>
+				<h4>Proceso de Investigación</h4>
+				<img
+					src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
+			</div>
+<div>
+				<h4>Proceso de Contratación</h4>
+				<img
+					src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n.PNG">
+			</div>
+<div>
+				<h4>Proceso de contratación (Personal de apoyo)</h4>
+				<img
+					src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n%20(Personal%20apoyo%20acad%C3%A9mico).PNG">
+			</div>
+</div>
