@@ -148,4 +148,18 @@ A continuación se presentan los interesados identificados en el caso de estudio
     <td></td>
     <td></td>
  </tr>
+ <tr>
+    <td>Seguridad</td>
+    <td>Coordinador de seguridad física</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr>
+ <tr>
+    <td>Oficina de Planeación de la Universidad</td>
+    <td>Funcionario de planeación</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr>
 </table>
