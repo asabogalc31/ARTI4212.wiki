@@ -1,4 +1,4 @@
-A continuación se presentan los interesados identificados en el caso de estudio. Su nivel interés y poder en la implementación de mejoras en la Universidad de Los Alpes, se miden en una escala de 1 a 5, donde 1 es el valor más bajo de interés y 5 representa un nivel interés muy alto.
+<p>A continuación se presentan los interesados identificados en el caso de estudio. Su nivel interés y poder en la implementación de mejoras en la Universidad de Los Alpes, se miden en una escala de 1 a 5, donde 1 es el valor más bajo de interés y 5 representa un nivel interés muy alto.</p>
 
 <table>
  <tr>
