@@ -113,6 +113,10 @@
   <td><b>Ubicación en el portafolio del negocio:</b></td>
   <td colspan="3">Maestría</td>
  </tr>
+<tr>
+<td><b>Factor de exito asociado asociado:</b></td>
+  <td colspan="3">Programas en areas estrategicas</td>
+</tr>
 </table>
 
 <br>
@@ -171,6 +175,10 @@
   <td><b>Ubicación en el portafolio del negocio:</b></td>
   <td colspan="3">Tesorería</td>
  </tr>
+<tr>
+<td><b>Factor de exito asociado asociado:</b></td>
+  <td colspan="3">Uso eficiente y transparente de los recursos</td>
+</tr>
 </table>
 
 <br>
@@ -229,6 +237,10 @@
   <td><b>Ubicación en el portafolio del negocio:</b></td>
   <td colspan="3">Procesos Administrativos</td>
  </tr>
+<tr>
+<td><b>Factor de exito asociado asociado:</b></td>
+  <td colspan="3">Uso eficiente y transparente de los recursos</td>
+</tr>
 </table>
 
 <br>
@@ -286,6 +298,10 @@
   <td><b>Ubicación en el portafolio del negocio:</b></td>
   <td colspan="3">Pregrado</td>
  </tr>
+<tr>
+<td><b>Factor de exito asociado asociado:</b></td>
+  <td colspan="3">Reduccion de la Desercion de estudiantes</td>
+</tr>
 </table>
 
 <br>
@@ -344,6 +360,10 @@
   <td><b>Ubicación en el portafolio del negocio:</b></td>
   <td colspan="3">Maestrías y Doctorados</td>
  </tr>
+<tr>
+<td><b>Factor de exito asociado asociado:</b></td>
+  <td colspan="3">Uso eficiente y transparente de los recursos</td>
+</tr>
 </table>
 
 <br>
@@ -402,4 +422,8 @@
   <td><b>Ubicación en el portafolio del negocio:</b></td>
   <td colspan="3">Unidades administrativas</td>
  </tr>
+<tr>
+<td><b>Factor de exito asociado asociado:</b></td>
+  <td colspan="3">Uso eficiente y transparente de los recursos</td>
+</tr>
 </table>
