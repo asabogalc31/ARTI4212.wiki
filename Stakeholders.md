@@ -51,6 +51,13 @@ A continuación se presentan los interesados identificados en el caso de estudio
     <td></td>
  </tr>
  <tr>
+    <td>Docentes</td>
+    <td>Docentes por facultad</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr>
+ <tr>
     <td>Vicerrectoría académica</td>
     <td>Representante de docentes</td>
     <td>Bogotá</td>
@@ -58,7 +65,14 @@ A continuación se presentan los interesados identificados en el caso de estudio
     <td></td>
  </tr>
  <tr>
-    <td>Consejo estudiantil</td>
+    <td>Estudiantes</td>
+    <td>Estudiantes por facultad</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr>
+ <tr>
+    <td>Concejo estudiantil</td>
     <td>Representante de estudiantes</td>
     <td>Bogotá</td>
     <td></td>
@@ -102,6 +116,13 @@ A continuación se presentan los interesados identificados en el caso de estudio
  <tr>
     <td>Registro y control</td>
     <td>Coordinador de registro y control</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr> 
+ <tr>
+    <td>Tesorería</td>
+    <td>Funcionario encargado de la unidad de tesorería</td>
     <td>Bogotá</td>
     <td></td>
     <td></td>
