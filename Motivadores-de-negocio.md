@@ -51,6 +51,10 @@
   <td><b>Ubicación en el portafolio del negocio:</b></td>
   <td colspan="3">Maestrías y Doctorados</td>
  </tr>
+<tr>
+<td><b>Factor de exito asociado asociado:</b></td>
+  <td colspan="3">Programas en areas estrategicas</td>
+</tr>
 </table>
 
 <br>
