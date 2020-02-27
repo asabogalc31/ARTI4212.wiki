@@ -127,4 +127,25 @@ A continuación se presentan los interesados identificados en el caso de estudio
     <td></td>
     <td></td>
  </tr>
+ <tr>
+    <td>Externos</td>
+    <td>Egresados</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr>
+ <tr>
+    <td>Externos</td>
+    <td>Donantes</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr>
+ <tr>
+    <td>Externos</td>
+    <td>Empresas</td>
+    <td>Bogotá</td>
+    <td></td>
+    <td></td>
+ </tr>
 </table>
