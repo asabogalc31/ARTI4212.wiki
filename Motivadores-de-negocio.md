@@ -52,8 +52,8 @@
   <td colspan="3">Maestrías y Doctorados</td>
  </tr>
 <tr>
-<td><b>Factor de exito asociado:</b></td>
-  <td colspan="3">Programas en areas estrategicas</td>
+<td><b>Factor de éxito asociado:</b></td>
+  <td colspan="3">Programas en áreas estratégicas</td>
 </tr>
 </table>
 
@@ -114,8 +114,8 @@
   <td colspan="3">Maestría</td>
  </tr>
 <tr>
-<td><b>Factor de exito asociado:</b></td>
-  <td colspan="3">Programas en areas estrategicas</td>
+<td><b>Factor de éxito asociado:</b></td>
+  <td colspan="3">Programas en áreas estratégicas</td>
 </tr>
 </table>
 
@@ -176,7 +176,7 @@
   <td colspan="3">Tesorería</td>
  </tr>
 <tr>
-<td><b>Factor de exito asociado:</b></td>
+<td><b>Factor de éxito asociado:</b></td>
   <td colspan="3">Uso eficiente y transparente de los recursos</td>
 </tr>
 </table>
@@ -238,7 +238,7 @@
   <td colspan="3">Procesos Administrativos</td>
  </tr>
 <tr>
-<td><b>Factor de exito asociado:</b></td>
+<td><b>Factor de éxito asociado:</b></td>
   <td colspan="3">Uso eficiente y transparente de los recursos</td>
 </tr>
 </table>
@@ -299,8 +299,8 @@
   <td colspan="3">Pregrado</td>
  </tr>
 <tr>
-<td><b>Factor de exito asociado:</b></td>
-  <td colspan="3">Reduccion de la Desercion de estudiantes</td>
+<td><b>Factor de éxito asociado:</b></td>
+  <td colspan="3">Reducción de la deserción de estudiantes</td>
 </tr>
 </table>
 
@@ -361,7 +361,7 @@
   <td colspan="3">Maestrías y Doctorados</td>
  </tr>
 <tr>
-<td><b>Factor de exito asociado asociado:</b></td>
+<td><b>Factor de éxito asociado asociado:</b></td>
   <td colspan="3">Uso eficiente y transparente de los recursos</td>
 </tr>
 </table>
@@ -423,7 +423,7 @@
   <td colspan="3">Unidades administrativas</td>
  </tr>
 <tr>
-<td><b>Factor de exito asociado:</b></td>
+<td><b>Factor de éxito asociado:</b></td>
   <td colspan="3">Uso eficiente y transparente de los recursos</td>
 </tr>
 </table>
