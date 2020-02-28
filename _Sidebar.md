@@ -12,7 +12,7 @@
         <ul>
             <li><a href="https://github.com/asabogalc31/ARTI4212/wiki/Prueba">Vista de procesos</a></li>
             <li><a href="">Vista de aplicaciones</a></li>
-            <li><a href="">Vista de información</a></li>
+            <li><a href="https://bit.ly/394YtBe">Vista de información</a></li>
             <li><a href="">Vista de integración</a></li>
         </ul>
     </li>
