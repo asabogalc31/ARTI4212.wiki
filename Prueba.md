@@ -1,6 +1,7 @@
 <div>
         <div><h1>Procesos</h1></div>
         <div><h4>Macroproceso</h4>
+             <h5>A continuación el macro proceso de la universidad de los Alpes el cuál muestra la cadena de valor y la relación de los procesos que soportan el negocio.</h5>
              <img src="https://github.com/cajagobe/images/blob/master/Macroproceso%20Universidad%20de%20los%20Alpes.jpg">
 	</div>
 	<div><h4>Proceso de Inscripción</h4>
