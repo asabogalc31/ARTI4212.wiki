@@ -1,9 +1,11 @@
 <div>
-     <div><h1>Procesos</h1></div>
+        <div><h1>Procesos</h1></div>
+        <div><h4>Macroproceso</h4>
+             <img src="https://github.com/cajagobe/images/blob/master/Macroproceso%20Universidad%20de%20los%20Alpes.jpg">
+	</div>
 	<div><h4>Proceso de Inscripción</h4>
              <img src="https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG">
 	</div>
-
 	<div><h4>Proceso de Matrícula</h4>
              <img src="https://github.com/cajagobe/images/blob/master/Matricula.PNG">
 	</div>
