@@ -15,9 +15,9 @@
 					src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
 			</div>
 <div>
-				<h4>Proceso de Investigación</h4>
+				<h4>Seguimiento a Estudiantes</h4>
 				<img
-					src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
+					src="https://github.com/cajagobe/images/blob/master/Seguimiento%20a%20estudiantes.PNG">
 			</div>
 <div>
 				<h4>Proceso de Contratación</h4>
