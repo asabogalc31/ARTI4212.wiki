@@ -8,8 +8,8 @@
   <td colspan="4">El pago de la inscripción tiene dos opciones: Pago electrónico o consignación bancaria</td>
  </tr>
   <tr>
-  <td><b>Establecida por: Procesos Acádemicos</b></td>
-  <td colspan="4"></td>
+  <td><b>Establecida por:</b></td>
+  <td colspan="4">Procesos Acádemicos</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
@@ -32,8 +32,8 @@
   <td colspan="4">Los invitados pueden ingresar a la universidad con autorización de un funcionario de la institución</td>
  </tr>
   <tr>
-  <td><b>Establecida por: Procesos de soporte</b></td>
-  <td colspan="4"></td>
+  <td><b>Establecida por:</b></td>
+  <td colspan="4">Procesos de soporte</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
@@ -56,8 +56,8 @@
   <td colspan="4">Los docentes tienen una fecha límite para publicar las notas finales de sus cursos responsables</td>
  </tr>
   <tr>
-  <td><b>Establecida por: Vicerrectoría académica</b></td>
-  <td colspan="4"></td>
+  <td><b>Establecida por:</b></td>
+  <td colspan="4">Vicerrectoría académica</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
