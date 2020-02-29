@@ -21,6 +21,29 @@
  </tr>
 </table>
 <br>
+<table>
+ <tr>
+  <td><b>ID: RN-02</b></td>
+  <td colspan="2"><b>Ingreso de estudiantes a la universidad</b></td>
+ </tr>
+ <tr>
+  <td><b>Descripción:</b></td>
+  <td colspan="4">Es requerido que los universitarios estén inscritos en el sistema de Mastín para ingresar por los torniquetes de la universidad</td>
+ </tr>
+  <tr>
+  <td><b>Establecida por:</b></td>
+  <td colspan="4">Procesos de soporte</td>
+ </tr>
+ <tr>
+  <td><b>Alternativas:</b></td>
+  <td colspan="4"></td>
+ </tr>
+ <tr>
+  <td><b>Observaciones:</b></td>
+  <td colspan="4"></td>
+ </tr>
+</table>
+<br>
 
 <table>
  <tr>
