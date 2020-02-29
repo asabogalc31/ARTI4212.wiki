@@ -1,6 +1,6 @@
 <table>
  <tr>
-  <td><b>ID Restricción:RN-01</b></td>
+  <td><b>ID: RN-01</b></td>
   <td colspan="2"><b>Pago de inscripción</b></td>
  </tr>
  <tr>
@@ -24,7 +24,7 @@
 
 <table>
  <tr>
-  <td><b>ID Restricción: RN-03</b></td>
+  <td><b>ID: RN-03</b></td>
   <td colspan="2"><b>Ingreso de usuarios Invitados</b></td>
  </tr>
  <tr>
@@ -48,7 +48,7 @@
 
 <table>
  <tr>
-  <td><b>ID Restricción:RN-04</b></td>
+  <td><b>ID: RN-04</b></td>
   <td colspan="2"><b>Fecha Limite entrega Notas</b></td>
  </tr>
  <tr>
@@ -72,7 +72,7 @@
 
 <table>
  <tr>
-  <td><b>ID Restricción: RN-05</b></td>
+  <td><b>ID: RN-05</b></td>
   <td colspan="2"><b>Proceso de admisión por facultad</b></td>
  </tr>
  <tr>
@@ -96,7 +96,7 @@
 
 <table>
  <tr>
-  <td><b>ID Restricción: RN-06</b></td>
+  <td><b>ID: RN-06</b></td>
   <td colspan="2"><b>Nombre:</b></td>
  </tr>
  <tr>
@@ -119,7 +119,7 @@
 
 <table>
  <tr>
-  <td><b>ID Restricción: RN-07</b></td>
+  <td><b>ID: RN-07</b></td>
   <td colspan="2"><b>Nombre:</b></td>
  </tr>
  <tr>
@@ -142,7 +142,7 @@
 
 <table>
  <tr>
-  <td><b>ID Restricción: RN-08</b></td>
+  <td><b>ID: RN-08</b></td>
   <td colspan="2"><b>Nombre:</b></td>
  </tr>
  <tr>
