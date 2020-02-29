@@ -5,6 +5,7 @@
              <img src="https://github.com/cajagobe/images/blob/master/Macroproceso%20Universidad%20de%20los%20Alpes.jpg">
 	</div>
 	<div><h4>Proceso de Inscripción</h4>
+             <h5>Este proceso corresponde al conjunto de actividades que una persona realiza para realizar la inscripción a un programa para un periodo en específico.</h5>
              <img src="https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG">
 	</div>
 	<div><h4>Proceso de Matrícula</h4>
