@@ -85,8 +85,20 @@
         <td>Informacion de Grados y Certificaciones desarrollado en PHP sobre una base de datos Oracle.</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Sistema Sócrates</td>
+        <td>Información de Profesores desarrollado de JEE5/Glassfish y base de datos Oracle.</td>
+    </tr>
+    <tr>
+        <td>Sistema Moodle</td>
+        <td>Soporte electrónico de cursos. Publicación de Material</td>
+    </tr>
+    <tr>
+        <td>Sistema Alejandría</td>
+        <td>Sistema comercial para la administración de Bibliotecas. Desarrollado en JEE</td>
+    </tr>
+    <tr>
+        <td>Sistema Mastín</td>
+        <td>Sistema para administra el control de acceso físico a la universidad. Sistemas desarrollados en PHP con base de datos MySQL, trabaja sobre P2000 Cada campus de la universidad tiene una instalación diferente de Mastín.</td>
     </tr>
     <tr>
         <td></td>
