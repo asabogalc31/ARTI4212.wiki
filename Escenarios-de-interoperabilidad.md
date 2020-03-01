@@ -165,15 +165,15 @@
  </tr>
  <tr>
   <td><b>Origen</b></td>
-  <td>Sistema Sócrates</td>
+  <td>Sistema Alejandría</td>
  </tr>
  <tr>
   <td><b>Estímulo</b></td>
-  <td>Medición de la calidad, importancia y pertinencia de los artículos escritos por docente</td>
+  <td>Consulta de política de préstamo de libros según usuario</td>
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
-  <td>Sistema Publindex</td>
+  <td>Base de datos de sistema Disciple</td>
  </tr>
  <tr>
   <td><b>Ambiente</b></td>
@@ -181,43 +181,11 @@
  </tr>
  <tr>
   <td><b>Respuesta</b></td>
-  <td>El resultado de la medición del artículo según los factores a evaluar</td>
+  <td>Aprobación de préstamo de libros según la política que le aplique al usuario</td>
  </tr>
  <tr>
   <td><b>Medida de la respuesta</b></td>
-  <td>Por cada artículo conocer la medición del docente el 100% de las veces que se consulte la información en un tiempo no mayor a 2 días</td>
- </tr>
-</table>
-<br><br>
-
-<table>
- <tr>
-  <td><b>Porción del escenario</b></td>
-  <td><b>Posibles valores</b></td>
- </tr>
- <tr>
-  <td><b>Origen</b></td>
-  <td>Sistema Sócrates</td>
- </tr>
- <tr>
-  <td><b>Estímulo</b></td>
-  <td>Medición de la calidad, importancia y pertinencia de los artículos escritos por docente</td>
- </tr>
- <tr>
-  <td><b>Artefacto</b></td>
-  <td>Sistema Scopus</td>
- </tr>
- <tr>
-  <td><b>Ambiente</b></td>
-  <td>Sistema con prestación de operación normal y activo</td>
- </tr>
- <tr>
-  <td><b>Respuesta</b></td>
-  <td>El resultado de la medición del artículo según los factores a evaluar</td>
- </tr>
- <tr>
-  <td><b>Medida de la respuesta</b></td>
-  <td>Por cada artículo conocer la medición del docente el 100% de las veces que se consulte la información en un tiempo no mayor a 2 días</td>
+  <td>En un tiempo no mayor a un minuto obtener la respuesta de aprobación para el 100% de los libros que se solicitan en calidad de préstamo.</td>
  </tr>
 </table>
 <br><br>
@@ -237,7 +205,7 @@
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
-  <td>Base de datos de sistema Disciple</td>
+  <td></td>
  </tr>
  <tr>
   <td><b>Ambiente</b></td>
