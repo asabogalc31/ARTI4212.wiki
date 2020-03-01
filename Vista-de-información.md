@@ -5,9 +5,13 @@ En el documento, se utiliza la notación gráfica UML para construir un diagrama
 <img src="https://www.lucidchart.com/publicSegments/view/b142c7d6-e53d-408d-a872-c01607429f7f/image.png">
 
 ## Gestión académica
-Las entidades principales para la gestión académica están centradas en el objeto **Programa**, del cual la Universidad de los Alpes tiene 23 instancias.
+Las entidades para la gestión académica están centradas en el objeto **Programa**, del cual la Universidad de los Alpes tiene 23 instancias.
 <img src="https://www.lucidchart.com/publicSegments/view/e847e097-df31-4df9-a753-e92912aa4b14/image.png">
-
+### Admisiones
+El proceso de admisión está definido por la entidad **Candidato**, una persona que se presenta a la Universidad de los Alpes para ser parte de un programa:
+* El candidato se presenta dentro de un periodo específico
+* Según los resultados de su examen de admisión, se define si es aceptado.
+### Matrículas
 ## Investigación y proyectos
 <img src="https://www.lucidchart.com/publicSegments/view/13dea2ff-770d-4051-a537-452a968234b0/image.png">
 
