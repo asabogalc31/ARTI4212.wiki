@@ -205,7 +205,7 @@
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
-  <td></td>
+  <td>Componente de SAP PI</td>
  </tr>
  <tr>
   <td><b>Ambiente</b></td>
