@@ -9,7 +9,7 @@
  </tr>
  <tr>
   <td><b>Estímulo</b></td>
-  <td>Actualización de la información de contacto de los estudiantes</td>
+  <td>Actualizar de la información de contacto de los estudiantes</td>
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
