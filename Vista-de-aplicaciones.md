@@ -1,3 +1,11 @@
+<h2>Nomenclatura</h2>
+<p>Aquí va la descripción</p>
+
+<h2>Vista de aplicaciones</h2>
+<img src="https://www.lucidchart.com/publicSegments/view/92cc15db-07ea-4f07-be64-d4fad098f897/image.png">
+<p>Aquí va la descripción</p>
+
+<h2>Especificación</h2>
 <p>Los sistemas que dan cubrimiento de los procesos de la Universidad de los Alpes son los siguientes:</p>
 <table>
     <tr>
