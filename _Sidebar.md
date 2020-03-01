@@ -7,8 +7,12 @@
             <li><a href="https://bit.ly/31SBkit">Puntos de dolor</a></li>
         </ul>
     </li>        
-    <li><a href="https://bit.ly/3800rkY">Restricciones de negocio</a></li>
-    <li><a href="https://bit.ly/2T6BqjH">Restricciones de tecnología</a></li>
+    <li><a href="">Restricciones de negocio</a>
+        <ul>
+            <li><a href="https://bit.ly/3800rkY">Restricciones de negocio</a></li>
+            <li><a href="https://bit.ly/2T6BqjH">Restricciones de tecnología</a></li>
+        </ul>
+    </li>
     <li><a href="">Arquitectura AS-IS</a>
         <ul>
             <li><a href="https://bit.ly/2vjFHaJ">Vista de procesos</a></li>
