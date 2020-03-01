@@ -12,6 +12,7 @@ El proceso de admisión está definido por la entidad **Candidato**, una persona
 * El candidato se presenta dentro de un periodo específico
 * Según los resultados de su examen de admisión, se define si es aceptado.
 ### Matrículas
+El proceso de 
 ## Investigación y proyectos
 <img src="https://www.lucidchart.com/publicSegments/view/13dea2ff-770d-4051-a537-452a968234b0/image.png">
 
