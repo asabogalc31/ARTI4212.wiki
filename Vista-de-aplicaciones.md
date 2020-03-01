@@ -1,0 +1,31 @@
+<p>Los sistemas que dan cubrimiento de los procesos de la Universidad de los Alpes son los siguientes:</p>
+<table>
+    <tr>
+        <td>Aplicación o Módulo</td>
+        <td>Descripción</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
