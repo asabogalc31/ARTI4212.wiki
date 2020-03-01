@@ -5,6 +5,90 @@
         <td>Descripción</td>
     </tr>
     <tr>
+        <td>SAP Enterprise Central Component</td>
+        <td>Solución comercial de Planificación de recursos empresariales desarrollada en ABAP la cual esta compuesta por diferentes módulos para dar cubrimiento a los diferentes procesos empresariales.</td>
+    </tr>
+    <tr>
+        <td>SAP Finanzas (FI)</td>
+        <td>Módulo de SAP ECC en el cual se realizan los procesos financieros. Con este módulo la Universidad de los Alpes se contabiliza y crean reportes financieros.<br/> La Integración con Bancos manual.</td>
+    </tr>
+    <tr>
+        <td>SAP Travel Management (FI -TV)</td>
+        <td>Módulo de SAP ECC en el cual se administra la Gestión de Viajes</td>
+    </tr>
+    <tr>
+        <td>SAP Financial Contract Accounts Payable and Receivable (FICA)</td>
+        <td>Módulo de SAP ECC que se utiliza para tener control de las cuentas por cobrar el cual aplica para algunas verticales de industria cuando se manejan altos volúmenes de clientes con diferentes tipos de cuentas por pagar. SAP consulta en Disciple el valor a pagar de acuerdo a las materias y cursos inscritos. Los estudiantes consultan el valor del pago de la matricula.</td>
+    </tr>
+    <tr>
+        <td>SAP Funds Management (FM)</td>
+        <td>Módulo de SAP ECC para el control presupuestal utilizando centros gestores.</td>
+    </tr>
+    <tr>
+        <td>SAP Asset Management (AM)</td>
+        <td>Módulo utilizado para la administración de los activos fijos de la Universidad de los Alpes. Se hacen proceso de activos de altas, bajas y amortizaciones entre otros.</td>
+    </tr>
+    <tr>
+        <td>SAP Controlling (CO)</td>
+        <td>Módulo de SAP ECC utilizado para el control y administración de los costos e ingresos haciendo uso principalmente de los Centros de Costos, Centros de Beneficio y Ordenes Internas.</td>
+    </tr>
+    <tr>
+        <td>SAP Material Management (MM)</td>
+        <td>Modulo de SAP ECC para la administración de compras, inventarios, materiales y servicios.</td>
+    </tr>
+    <tr>
+        <td>SAP Sales and Distribution (SD)</td>
+        <td>Módulo de SAP ECC para los procesos de Ventas y entregas (despachos) y la administración de clientes</td>
+    </tr>
+    <tr>
+        <td>SAP Project System (PS)</td>
+        <td>Modulo de SAP ECC para la planeación, ejecución y control de los proyectos.</td>
+    </tr>
+    <tr>
+        <td>SAP Human Capital Management (HCM)</td>
+        <td>Módulo de SAP ECC para la administración de los Recursos Humanos que contempla procesos de reclutamiento, selección, contratación entre otros</td>
+    </tr>
+    <tr>
+        <td>SAP Mantenimiento de Planta(PM)</td>
+        <td>Modulo de SAP ECC para la planeación, ejecución y control de los mantenimientos de los equipos.</td>
+    </tr>
+    <tr>
+        <td>SAP Contratos</td>
+        <td>Modulo de SAP para la creación y administración de contratos</td>
+    </tr>
+    <tr>
+        <td>SAP Business Warehouse (BW)</td>
+        <td>Solución de SAP para tener cubos de información de diferentes sistemas</td>
+    </tr>
+    <tr>
+        <td>SAP Business Object (BO)</td>
+        <td>Solución de SAP para la creación de reportes de Inteligencia de negocios.</td>
+    </tr>
+    <tr>
+        <td>SAP Process Orchestation PI/PO</td>
+        <td>Bus de Integración de SAP para centralizar y administrar el intercambio de información.</td>
+    </tr>
+    <tr>
+        <td>Disciple</td>
+        <td>Solución de SmartAcademy LLC desarrollado sobre Oracle Forms. Se hace la administración académica: materias a cursar, matriculas, información de estudiantes, profesores y cursos. Se carga la información de los candidatos admitidos. Inscripción de las materias a cursar por parte de los estudiantes Inscripción de los horarios de los estudiantes. Cuando se realiza el pago Disciple hace una consulta a SAP y actualiza el status de los estudiantes. El sistema tiene muchas personalizaciones lo cual genera dificultades para su actualización.</td>
+    </tr>
+    <tr>
+        <td>Sistema Course Quality</td>
+        <td>Realización de encuestas de evaluación. Sistema desarrollado en Ruby On Rails sobre una base de datos MySQL Extrae de Disicple a través de servicios web la información de: estudiantes, profesores y cursos.</td>
+    </tr>
+    <tr>
+        <td>Sistema de Admisiones</td>
+        <td>Sistema que da soporte al proceso de admisiones desarrollado de PHP con base de datos Oracle. Formulario de inscripciones a cursos. Pago en línea de los cursos. Se cargan los resultados de los exámenes de admisión a partir de un Excel. Revisión y selección de los candidatos.</td>
+    </tr>
+    <tr>
+        <td>Sistema Títulos</td>
+        <td>Informacion de Grados y Certificaciones desarrollado en PHP sobre una base de datos Oracle.</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td></td>
         <td></td>
     </tr>
