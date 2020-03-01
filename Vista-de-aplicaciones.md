@@ -101,27 +101,55 @@
         <td>Sistema para administra el control de acceso físico a la universidad. Sistemas desarrollados en PHP con base de datos MySQL, trabaja sobre P2000 Cada campus de la universidad tiene una instalación diferente de Mastín.</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Ms Directorio Activo</td>
+        <td>Información de autenticación de usuarios de la universidad.</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>MS Exchange</td>
+        <td>Correo en la nube de Microsoft</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Sistema SalesForce</td>
+        <td>CRM en la nube, se utiliza para administrar las relaciones con egresados, empresas y donantes y envió de correos masivos. Envió de correos a todos los inscritos (admitidos y no admitidos)</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Sitio Web oficial de la Universidad de los Alpes.</td>
+        <td>Publicación de los candidatos admitidos.</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Sitio Web Oficial de la Universidad</td>
+        <td>Información general de la Universidad, se actualiza con noticias.</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Sitios Web eventos</td>
+        <td>Publicación de eventos: Charlas, congresos y conciertos entre otros gratis.</td>
+    </tr>
+    <tr>
+        <td>Sitios Web especializados</td>
+        <td>Publicación de eventos que requieren pago.</td>
+    </tr>
+    <tr>
+        <td>Sitios Web Facultades</td>
+        <td>Sitios Web de las diferentes facultades.</td>
+    </tr>
+    <tr>
+        <td>Sitios Web Grupos de Investigación</td>
+        <td>Sitios Web de los grupos de investigación.</td>
+    </tr>
+    <tr>
+        <td>Sitios Web proyectos</td>
+        <td>Sitios Web de los proyectos.</td>
+    </tr>
+    <tr>
+        <td>Sitios Web profesores</td>
+        <td>Sitios Web profesores</td>
+    </tr>
+    <tr>
+        <td>Sitios Web cursos</td>
+        <td>Sitios Web cursos</td>
+    </tr>
+    <tr>
+        <td>Sitios Web seminarios</td>
+        <td>Sitios Web seminarios</td>
     </tr>
 </table>
