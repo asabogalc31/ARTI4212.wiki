@@ -105,7 +105,7 @@
  </tr>
  <tr>
   <td><b>Estímulo</b></td>
-  <td>Actualización de notas definitivas de los estudiantes</td>
+  <td>Actualizar de notas definitivas de los estudiantes</td>
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
@@ -137,7 +137,7 @@
  </tr>
  <tr>
   <td><b>Estímulo</b></td>
-  <td>Consulta información de cada programa (estudiantes activos, nuevos estudiantes, número de egresados) para ser reportar las estadísticas al Ministerio de Educación y al Ministerio de trabajo</td>
+  <td>Consultar información de cada programa (estudiantes activos, nuevos estudiantes, número de egresados) para ser reportar las estadísticas al Ministerio de Educación y al Ministerio de trabajo</td>
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
@@ -169,7 +169,7 @@
  </tr>
  <tr>
   <td><b>Estímulo</b></td>
-  <td>Consulta de política de préstamo de libros según usuario</td>
+  <td>Consultar de política de préstamo de libros según usuario</td>
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
@@ -201,7 +201,7 @@
  </tr>
  <tr>
   <td><b>Estímulo</b></td>
-  <td>Consulta de política de préstamo de libros según usuario</td>
+  <td>Consultar de política de préstamo de libros según usuario</td>
  </tr>
  <tr>
   <td><b>Artefacto</b></td>
