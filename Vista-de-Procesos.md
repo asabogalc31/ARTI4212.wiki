@@ -23,4 +23,7 @@
 	<div><h4>Proceso de contratación (Personal de apoyo)</h4>
              <img src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n%20(Personal%20apoyo%20acad%C3%A9mico).PNG">
 	</div>
+        <div><h4>Nomenclatura</h4>
+              <img src="https://github.com/cajagobe/images/blob/master/Nomenclatura.PNG">
+        </div>
 </div>
