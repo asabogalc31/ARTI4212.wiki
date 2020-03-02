@@ -1,4 +1,3 @@
-<h1>Integraciones SAP Disciple</h1>
 
 <h2>Consultar información del plan de semestre estudiante en Disciple</h2>
 
