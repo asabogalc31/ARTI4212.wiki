@@ -4,11 +4,11 @@
              <img src="https://github.com/cajagobe/images/blob/master/Arquitectura%20AS-IS%20-%20Vista%20de%20procesos.jpg">
 	</div>
 	<div><h4>Proceso de Inscripción</h4>
-             <h5>Este proceso corresponde al conjunto de actividades que una persona realiza para realizar la inscripción a un programa para un periodo en específico.</h5>
+             <p>Este proceso corresponde al conjunto de actividades que una persona realiza para realizar la inscripción a un programa para un periodo en específico.</p>
              <img src="https://github.com/cajagobe/images/blob/master/Inscripci%C3%B3n.PNG">
 	</div>
 	<div><h4>Proceso de Matrícula</h4>
-<h5>El proceso de matrícula es el conjunto de políticas, procedimientos y actividades, que permiten mantener la continuidad de los alumnos antiguos y el ingreso de alumnos nuevos, en el Sistema de Educación Oficial del País. </h5>
+<p>El proceso de matrícula es el conjunto de políticas, procedimientos y actividades, que permiten mantener la continuidad de los alumnos antiguos y el ingreso de alumnos nuevos, en el Sistema de Educación Oficial del País. </p>
              <img src="https://github.com/cajagobe/images/blob/master/Matricula.PNG">
 	</div>
 	<div><h4>Proceso de Investigación</h4>
