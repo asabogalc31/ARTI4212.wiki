@@ -12,10 +12,13 @@
              <img src="https://github.com/cajagobe/images/blob/master/Matricula.PNG">
 	</div>
 	<div><h4>Proceso de Investigación</h4>
-            <p>El proceso de investigación lo realizan los profesores con el aval de la oficina de proyectos con el ánimo de mantener los currículos actualizados y relevantes</p>
+            <p>El proceso de investigación lo realizan los profesores con el aval de la oficina de proyectos con el ánimo de mantener los currículos actualizados y relevantes.</p>
              <img src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
 	</div>
 	<div><h4>Seguimiento a Estudiantes</h4>
+             <p>El tercer factor es la realización permanente de actividades para la reducción de la deserción entre los 
+                estudiantes, las cuales inician en el proceso de admisiones e incluyen un monitoreo de los estudiantes a 
+                lo largo de toda su carrera.</p>
              <img src="https://github.com/cajagobe/images/blob/master/Seguimiento%20a%20estudiantes.PNG">
 	</div>
 	<div><h4>Proceso de Contratación</h4>
