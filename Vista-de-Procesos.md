@@ -30,6 +30,7 @@
              <img src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n.PNG">
 	</div>
 	<div><h4>Proceso de contratación (Personal de apoyo)</h4>
+            <p align="justify">Otro tipo de contratación es el que se aplica al personal para apoyo académico, el cual siempre se realiza de forma temporal y solamente se tienen en cuenta los estudiantes de la Universidad. Este personal incluye monitores para los cursos, monitores para salas de cómputo, asistentes de laboratorios, y personal de apoyo para eventos académicos. Este proceso es ligero por la cantidad de contrataciones de este tipo que se realizan durante las semanas iniciales de cada semestre.</p>
              <img src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n%20(Personal%20apoyo%20acad%C3%A9mico).PNG">
 	</div>
         <div><h4>Nomenclatura</h4>
