@@ -21,7 +21,7 @@
             <li><a href="https://bit.ly/2I56ERV">Vista de integración</a></li>
               <ul>
                  <li><a href="https://bit.ly/39cm2Io">Integraciones SAP - Disciple</a></li>
-                 <li><a href="https://bit.ly/39cm2Io">Sistema de admisiones - Pagos Online</a></li>
+                 <li><a href="https://bit.ly/38e43jx">Sistema de admisiones - Pagos Online</a></li>
               </ul>
         </ul>
     </li>
