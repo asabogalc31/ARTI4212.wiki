@@ -20,7 +20,9 @@
              <p align="justify">Uno de los procesos más relevantes en el qué hacer de la Universidad de los Alpes es la realización 
                 permanente de actividades para la reducción de la deserción entre los estudiantes, las cuales inician en 
                 el proceso de admisiones e incluyen un monitoreo de los estudiantes a lo largo de toda su carrera.</p>
+<div align="center">
              <img src="https://github.com/cajagobe/images/blob/master/Seguimiento%20a%20estudiantes.PNG">
+</div>
 	</div>
 	<div><h4>Proceso de Contratación</h4>
              <p align="justify">Un proceso importante y complejo es el de contratación, el cual se tipifica de las siguientes tres formas:
