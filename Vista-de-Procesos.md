@@ -22,6 +22,11 @@
              <img src="https://github.com/cajagobe/images/blob/master/Seguimiento%20a%20estudiantes.PNG">
 	</div>
 	<div><h4>Proceso de Contratación</h4>
+             <p>Un proceso importante y complejo es el de contratación, el cual se tipifica de las siguientes tres formas:
+                contratación de personal administrativo, contratación de profesores y contratación de apoyo        
+                académico temporal. La contratación de personal administrativo es bastante similar a la contratación que 
+                se realiza en cualquier empresa.
+             </p>
              <img src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n.PNG">
 	</div>
 	<div><h4>Proceso de contratación (Personal de apoyo)</h4>
