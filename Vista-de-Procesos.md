@@ -34,6 +34,7 @@
              <img src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n%20(Personal%20apoyo%20acad%C3%A9mico).PNG">
 	</div>
         <div><h4>Nomenclatura</h4>
+          <p align="justify">Esta sección tiene por objetivo definir el lenguaje de especificación de los procesos que se describen en la parte superior (BPMN 2.0) y con el cuál se establece un estándar dentro de la vista de procesos del presente caso de estudio.</p>
               <img src="https://github.com/cajagobe/images/blob/master/Nomenclatura.PNG">
         </div>
 </div>
