@@ -19,6 +19,10 @@
             <li><a href="https://bit.ly/2TaCWBp">Vista de aplicaciones</a></li>
             <li><a href="https://bit.ly/394YtBe">Vista de información</a></li>
             <li><a href="https://bit.ly/2I56ERV">Vista de integración</a></li>
+              <ul>
+                 <li><a href="https://bit.ly/39cm2Io">Integraciones SAP - Disciple</a></li>
+                  
+              </ul>
         </ul>
     </li>
     <li><a href="https://bit.ly/2SdMcV1">Escenarios de interoperabilidad</a></li>
