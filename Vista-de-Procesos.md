@@ -12,6 +12,7 @@
              <img src="https://github.com/cajagobe/images/blob/master/Matricula.PNG">
 	</div>
 	<div><h4>Proceso de Investigación</h4>
+            <p>El proceso de investigación lo realizan los profesores con el aval de la oficina de proyectos con el ánimo de mantener los currículos actualizados y relevantes</p>
              <img src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
 	</div>
 	<div><h4>Seguimiento a Estudiantes</h4>
