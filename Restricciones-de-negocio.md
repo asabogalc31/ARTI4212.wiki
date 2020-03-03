@@ -128,11 +128,11 @@
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Conciencias</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Definir medidas que contribuyan al cumplimiento de la actualización de información en ScienTI con el propósito de mantener la información completa en todo momento. </td>
  </tr>
  <tr>
   <td><b>Observaciones:</b></td>
