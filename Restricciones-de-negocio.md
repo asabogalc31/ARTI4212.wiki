@@ -151,11 +151,11 @@
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Oficina de archivos</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Implementar un programa de gestión documental con base en las normas, directrices, lineamientos y estándares de la industria para poder cumplir con las normas colombianas establecidas para el manejo de los documentos. </td>
  </tr>
  <tr>
   <td><b>Observaciones:</b></td>
