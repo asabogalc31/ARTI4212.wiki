@@ -174,11 +174,11 @@
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4">dsdsdsdasd</td>
+  <td colspan="4">Unidad de Tecnología</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Planear y establecer una estrategia de mejora contínua de la calidad de la información en términos de unicidad, consistencia y completitud  para su uso efectivo y eficiente en los procesos de negocio de la universidad.</td>
  </tr>
  <tr>
   <td><b>Observaciones:</b></td>
