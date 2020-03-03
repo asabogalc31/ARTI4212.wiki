@@ -174,7 +174,7 @@
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">dsdsdsdasd</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
