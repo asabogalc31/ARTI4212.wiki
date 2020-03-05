@@ -20,6 +20,11 @@ Una vez se confirme que el estudiante cumple con todos los requisitos de modific
 ## Investigación y proyectos
 Las actividades de investigación y proyectos están dirigidas por la entidad *Profesor*, quienes son responsables de realizar estas actividades en la Universidad de los Alpes.
 <img src="https://www.lucidchart.com/publicSegments/view/13dea2ff-770d-4051-a537-452a968234b0/image.png">
+Se contemplan cuatro actividades principales
+* Publicación de **Artículo**s: Los cuales son medidos por la universidad con el factor de impacto y las citaciones.
+* Participación en **Evento**s como congresos, seminarios y talleres.
+* Asesoría a estudiantes de **Tesis**
+* **Proyecto**s: Hace refencia a las consultorías especializadas e investigación aplicada. Además, se debe identificar los que son financiados por Colciencias, dado que van a tener unos requisitos especiales.
 
 ## Soporte de la universidad
 <img src="https://www.lucidchart.com/publicSegments/view/da9e685d-b663-4ee3-9df7-ec6e4c53f0b6/image.png">
