@@ -27,4 +27,10 @@ Se contemplan cuatro actividades principales
 * **Proyecto**s: Hace refencia a las consultorías especializadas e investigación aplicada. Además, se debe identificar los que son financiados por Colciencias, dado que van a tener unos requisitos especiales.
 
 ## Soporte de la universidad
+La Universidad de los Alpes tiene otros procesos que debe realizar tipicamente, a continuación una muestra significativa de la información involucrada.
 <img src="https://www.lucidchart.com/publicSegments/view/da9e685d-b663-4ee3-9df7-ec6e4c53f0b6/image.png">
+### Contratación
+Dentro del proceso de contratación de **Empleado**s se tienen en cuenta dos flujos:
+* La contratación del personal **Administrativo** la hace directamente la oficina de Talento Humano con la aprobación de la oficina Financiera
+* Por otro lado, la contratación de **Profesores** es responsabilidad de cada **Programa** con necesidades, cuando se toma una decisión se informa a la oficina de Talento Humano
+Adicionalmente, existe la contración de **Personal de Apoyo** que siempre es temporal y aplica solamente para **Estudiante**s. 
