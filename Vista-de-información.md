@@ -15,7 +15,8 @@ El proceso de admisión está definido por la entidad **Candidato**, una persona
 El proceso de matrículas se define con la entidad **Matricula**, cada estudiante tiene múltiples mátriculas según la cantidad de semestres que se vincule a la Universidad de los Alpes:
 * El costo de la matrícula se calcula a partir de la cantidad de entidades **CursoPeriodo** relacionadas.
 ### Títulos
-
+Cuando un estudiante solicita una verificación a través del Sistema Títulos, según el **Programa** en el que esté registrado tendrá una lista de requisitos diferente. Adicionalmente, el **Currículo** del programa que le aplique al estudiante definirá los cursos obligatorios y complementarios que debió cursar para poder obtener un título.
+Una vez se confirme que el estudiante cumple con todos los requisitos de modifica el *status* de activo a candidato a grado.
 ## Investigación y proyectos
 <img src="https://www.lucidchart.com/publicSegments/view/13dea2ff-770d-4051-a537-452a968234b0/image.png">
 
