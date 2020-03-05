@@ -12,7 +12,8 @@ El proceso de admisión está definido por la entidad **Candidato**, una persona
 * El candidato se presenta dentro de un periodo específico
 * Según los resultados de su examen de admisión, se define si es aceptado.
 ### Matrículas
-El proceso de 
+El proceso de matrículas se define con la entidad **Matricula**, cada estudiante tiene múltiples mátriculas según la cantidad de semestres que se vincule a la Universidad de los Alpes:
+* El costo de la matrícula se calcula a partir de la cantidad de entidades *CursoPeriodo* relacionadas.
 ## Investigación y proyectos
 <img src="https://www.lucidchart.com/publicSegments/view/13dea2ff-770d-4051-a537-452a968234b0/image.png">
 
