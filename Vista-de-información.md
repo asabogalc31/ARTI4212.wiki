@@ -18,6 +18,7 @@ El proceso de matrículas se define con la entidad **Matricula**, cada estudiant
 Cuando un estudiante solicita una verificación a través del Sistema Títulos, según el **Programa** en el que esté registrado tendrá una lista de requisitos diferente. Adicionalmente, el **Currículo** del programa que le aplique al estudiante definirá los cursos obligatorios y complementarios que debió cursar para poder obtener un título.
 Una vez se confirme que el estudiante cumple con todos los requisitos de modifica el *status* de activo a candidato a grado.
 ## Investigación y proyectos
+Las actividades de investigación y proyectos están dirigidas por la entidad *Profesor*, quienes son responsables de realizar estas actividades en la Universidad de los Alpes.
 <img src="https://www.lucidchart.com/publicSegments/view/13dea2ff-770d-4051-a537-452a968234b0/image.png">
 
 ## Soporte de la universidad
