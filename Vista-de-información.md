@@ -34,3 +34,7 @@ Dentro del proceso de contratación de **Empleado**s se tienen en cuenta dos flu
 * La contratación del personal **Administrativo** la hace directamente la oficina de Talento Humano con la aprobación de la oficina Financiera
 * Por otro lado, la contratación de **Profesores** es responsabilidad de cada **Programa** con necesidades, cuando se toma una decisión se informa a la oficina de Talento Humano
 Adicionalmente, existe la contración de **Personal de Apoyo** que siempre es temporal y aplica solamente para **Estudiante**s. 
+### Evaluaciones
+Las decisiones de aumentos salariales y promoción dentro de los escalafones del personal administrativo está dado por la **Evaluación de desempeño**. 
+### Biblioteca
+El proceso de **Préstamo** de **Libro**s a estudiantes, profesores y administrativos depende de las reglas de negocio que ha establecido la Universidad de los Alpes.
