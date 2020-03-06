@@ -9,7 +9,7 @@
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4">Departamento de sistemas</td>
+  <td colspan="4">Departamento de Tecnología</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
@@ -29,19 +29,19 @@
  </tr>
  <tr>
   <td><b>Descripción:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">La escalabilidad de la infraestructura es limitada por los recursos físicos en el data center On-Premise. Es decir que tecnológicamente se dificulta responder a picos de actividad, por ejemplo, el periodo de inscripción de materias. </td>
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Departamento de Tecnología</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Migrar los servicios tecnológicos con amplia variabilidad a un proveedor Cloud que tenga la capacidad de escalar con rapidez.</td>
  </tr>
  <tr>
   <td><b>Observaciones:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Se debe tener en cuenta regulaciones que limiten el almacenamiento de datos en centros externos al país.</td>
  </tr>
 </table>
 <br>
@@ -53,11 +53,11 @@
  </tr>
  <tr>
   <td><b>Descripción:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Debido a la alta inversión que tuvo para la universidad implementar SAP, es poco viable migrar a otros servicios.</td>
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Departamento Financiero</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
@@ -65,7 +65,7 @@
  </tr>
  <tr>
   <td><b>Observaciones:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">SAP es un producto con capacidades muy amplias que la Universidad de los Alpes necesita explotar.</td>
  </tr>
 </table>
 <br>
