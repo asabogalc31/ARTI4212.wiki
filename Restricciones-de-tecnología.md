@@ -72,21 +72,20 @@
 
 <table>
  <tr>
-  <td><b>ID Restricción:</b></td>
-  <td colspan="2"><b>Nombre:</b></td>
-  <td><b>Tipo:<br> Tecnología()  Negocio()</b></td>
+  <td><b>ID: RT0-4</b></td>
+  <td colspan="2"><b>Integración con bancos</b></td>
  </tr>
  <tr>
   <td><b>Descripción:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Se tiene una limitante a los servicios/APIs que los bancos expongan para poder integrarse automáticamente son sus sistemas.</td>
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Departamento de Tecnología</td>
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Desarrollar los adaptadores necesarios en SAP para poder integrarse con los sistemas de los bancos.</td>
  </tr>
  <tr>
   <td><b>Observaciones:</b></td>
