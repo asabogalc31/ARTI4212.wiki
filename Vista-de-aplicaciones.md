@@ -7,11 +7,11 @@
 
 <p align="JUSTIFY">- En color blanco están representados los sitios Web, que, aunque son más de 500, estos fueron agrupados de acuerdo a las temáticas de su contenido.</p>
 
-<p align="JUSTIFY">En color gris están las soluciones que pertenecen a entidades externas a la Universidad de los Alpes con las cuales existe algún intercambio de información.</p>
+<p align="JUSTIFY">- En color gris están las soluciones que pertenecen a entidades externas a la Universidad de los Alpes con las cuales existe algún intercambio de información.</p>
 
-<p align="JUSTIFY">Las líneas continuas representan las integraciones ya construidas que utilizan los sistemas de la Universidad.</p>
+<p align="JUSTIFY">- Las líneas continuas representan las integraciones ya construidas que utilizan los sistemas de la Universidad.</p>
 
-<p align="JUSTIFY">Las líneas punteadas representan integraciones manuales mediante la carga de un archivo.</p>
+<p align="JUSTIFY">- Las líneas punteadas representan integraciones manuales mediante la carga de un archivo.</p>
 
 <p align="JUSTIFY">Adicionalmente en la tabla siguiente se puede ver una breve descripción de cada una de las aplicaciones:</p>
 <div align="center">
