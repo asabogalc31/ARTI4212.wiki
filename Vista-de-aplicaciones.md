@@ -1,19 +1,19 @@
 <h2>Nomenclatura</h2>
-<p align="JUSTIFY">En la vista de aplicaciones se presentan las aplicaciones que dan cubrimiento a los procesos de la Universidad de los Alpes y las principales integraciones entre las soluciones, sin entrar en el detalle de estas integraciones, las cuales se pueden ver en la vista de integración
+<p align="JUSTIFY">En la vista de aplicaciones se presentan las aplicaciones que dan cubrimiento a los procesos de la Universidad de los Alpes y las principales integraciones entre las soluciones, sin entrar en el detalle de estas integraciones, las cuales se pueden ver en la vista de integración</p>
 
-En color azul se encuentra las aplicaciones SAP con sus módulos
+<p align="JUSTIFY">- En color azul se encuentra las aplicaciones SAP con sus módulos</p>
 
-En color rojo se encuentran las soluciones No SAP que dan cubrimiento a los procesos misionales y de apoyo a la Universidad de los Alpes.
+<p align="JUSTIFY">- En color rojo se encuentran las soluciones No SAP que dan cubrimiento a los procesos misionales y de apoyo a la Universidad de los Alpes.</p>
 
-En color blanco están representados los sitios Web, que, aunque son más de 500, estos fueron agrupados de acuerdo a las temáticas de su contenido.
+<p align="JUSTIFY">- En color blanco están representados los sitios Web, que, aunque son más de 500, estos fueron agrupados de acuerdo a las temáticas de su contenido.</p>
 
-En color gris están las soluciones que pertenecen a entidades externas a la Universidad de los Alpes con las cuales existe algún intercambio de información.
+<p align="JUSTIFY">En color gris están las soluciones que pertenecen a entidades externas a la Universidad de los Alpes con las cuales existe algún intercambio de información.</p>
 
-Las líneas continuas representan las integraciones ya construidas que utilizan los sistemas de la Universidad.
+<p align="JUSTIFY">Las líneas continuas representan las integraciones ya construidas que utilizan los sistemas de la Universidad.</p>
 
-Las líneas punteadas representan integraciones manuales mediante la carga de un archivo.
+<p align="JUSTIFY">Las líneas punteadas representan integraciones manuales mediante la carga de un archivo.</p>
 
-Adicionalmente en la tabla siguiente se puede ver una breve descripción de cada una de las aplicaciones:</p>
+<p align="JUSTIFY">Adicionalmente en la tabla siguiente se puede ver una breve descripción de cada una de las aplicaciones:</p>
 <div align="center">
     <img src="https://www.lucidchart.com/publicSegments/view/79f34b6b-dfec-4e87-8669-13eb91cb19bd/image.png" width="200px" height="200px">
 </div>
