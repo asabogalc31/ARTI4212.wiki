@@ -1,11 +1,11 @@
 <table>
  <tr>
   <td><b>ID: RT-01</b></td>
-  <td colspan="2"><b>Sistemas especializados y conectados</b></td>
+  <td colspan="2"><b>Heterogeneidad de los sistemas</b></td>
  </tr>
  <tr>
   <td><b>Descripción:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Los sistemas utilizan diferentes plataformas, lenguajes y protocolos que dificultan su integración. Por ejemplo Moodle está soportado por una base de datos Oracle diferente a la que utiliza Disciple.</td>
  </tr>
   <tr>
   <td><b>Establecida por:</b></td>
@@ -13,7 +13,7 @@
  </tr>
  <tr>
   <td><b>Alternativas:</b></td>
-  <td colspan="4"></td>
+  <td colspan="4">Implementar tácticas de interoperabilidad que permitan superar estas barreras técnicas.</td>
  </tr>
  <tr>
   <td><b>Observaciones:</b></td>
