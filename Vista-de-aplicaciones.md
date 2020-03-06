@@ -1,5 +1,8 @@
 <h2>Nomenclatura</h2>
-<p>Aquí va la descripción</p>
+<p>En esta sección se especifica la notación utilizada en la vista de aplicaciones</p>
+<div align="center">
+    <img src="https://www.lucidchart.com/publicSegments/view/79f34b6b-dfec-4e87-8669-13eb91cb19bd/image.png" width="200px" height="200px">
+</div>
 
 <h2>Vista de aplicaciones</h2>
 <img src="https://www.lucidchart.com/publicSegments/view/92cc15db-07ea-4f07-be64-d4fad098f897/image.png">
