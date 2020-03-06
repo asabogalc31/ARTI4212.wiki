@@ -1,5 +1,5 @@
 <h2>Nomenclatura</h2>
-<p>En la vista de aplicaciones se presentan las aplicaciones que dan cubrimiento a los procesos de la Universidad de los Alpes y las principales integraciones entre las soluciones, sin entrar en el detalle de estas integraciones, las cuales se pueden ver en la vista de integración
+<p align="JUSTIFY">En la vista de aplicaciones se presentan las aplicaciones que dan cubrimiento a los procesos de la Universidad de los Alpes y las principales integraciones entre las soluciones, sin entrar en el detalle de estas integraciones, las cuales se pueden ver en la vista de integración
 
 En color azul se encuentra las aplicaciones SAP con sus módulos
 
