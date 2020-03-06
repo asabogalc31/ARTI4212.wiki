@@ -7,6 +7,9 @@
 * Fabian Laverde - jf.laverde@uniandes.edu.co 
 * Alejandra Sabogal - ja.sabogal@uniandes.edu.co 
 
+<h4>Este documento tiene como finalidad describir un estado actual de los diferentes procesos y tecnología que posee la universidad de los Alpes, para tomar de decisiones de arquitectura de integración entre los diferentes desarrollos y aplicaciones, con el fin de mejorar las operaciones financieras y procesos administrativos y así contribuir a la transformación digital de la universidad.</h4>
+
+
 <h1>Contenido</h1>
 <ul>
      <li><a href="https://bit.ly/37eQlw7">Home</a></li>
