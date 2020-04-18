@@ -30,13 +30,13 @@
     <li><a href="">Arquitectura TO-BE</a>
         <ul>
             <li><a href="https://bit.ly/3eqFGmO">Vista de procesos</a></li>
-            <li><a href="">Vista de aplicaciones</a></li>
-            <li><a href="">Vista de información</a></li>
-            <li><a href="">Vista de integración</a></li>
+            <li><a href="https://bit.ly/2Vjc03D">Vista de aplicaciones</a></li>
+            <li><a href="https://bit.ly/3bfKn0R">Vista de información</a></li>
+            <li><a href="https://bit.ly/3cyiH7t">Vista de integración</a></li>
         </ul>
     </li>
-  <li><a href="">Decisiones arquitecturales</a></li>
-  <li><a href="">Blueprint y footprint de integración</a></li>
-  <li><a href="">Roadmap</a></li>
-  <li><a href="">Análisis de las inversiones requeridas y ROI</a></li>
+  <li><a href="https://bit.ly/3alUPm4">Decisiones arquitecturales</a></li>
+  <li><a href="https://bit.ly/2RIP8Z9">Blueprint y footprint de integración</a></li>
+  <li><a href="https://bit.ly/3akIH4I">Roadmap</a></li>
+  <li><a href="https://bit.ly/34TBdVy">Análisis de las inversiones requeridas y ROI</a></li>
 </ol>
