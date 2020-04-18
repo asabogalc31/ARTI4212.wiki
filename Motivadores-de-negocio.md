@@ -313,14 +313,14 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Permitir la publicación de artículos de investigación en Scienti y generación de certificaciones de manera automática.</td>
-  <td colspan="4">Reducción en los tiempos de certificaciones para aumentar la capacidad operativa.</td>
+  <td>Permitir la publicación de artículos de investigación en Scienti y generación de certificaciones de manera automática para cruzar información con Socrates. Además, integrar el sistema con Publindex y Scopus para poder incluir elementos como el factor de impacto y las citaciones en la medición de la actividad de los profesores.</td>
+  <td colspan="4">Reducción en los tiempos de certificaciones para aumentar la capacidad operativa y poder analizar el desempeño de los artículos publicados.</td>
  </tr>
  <tr>
   <td colspan="5"><b>Medida del impacto</b></td>
  </tr>
  <tr>
-  <td colspan="5">Ahorro hasta en un 50% del tiempo operativo del áre encargada de generación de certificados de investigadores y grupos.</td>
+  <td colspan="5">Ahorro hasta en un 50% del tiempo operativo del área encargada de generación de certificados de investigadores y grupos.</td>
  </tr>
  <tr>
   <td><b>Rangos</b></td>
