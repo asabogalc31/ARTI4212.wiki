@@ -21,4 +21,5 @@ Teniendo en cuenta que los costos se incrementan y la información de los estudi
 <li>Mastín: Control de acceso al campus</li>
 </ol>
 </li>
+<li>Toda compra nueva de infraestructura debe estar orientada a un modelo cloud</li>
 </ul>
