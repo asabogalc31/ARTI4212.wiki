@@ -1,0 +1,1 @@
+Vista de información TO-BE
