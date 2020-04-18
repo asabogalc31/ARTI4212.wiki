@@ -1,28 +1,5 @@
 <table>
  <tr>
-  <td><b>ID: RN-01</b></td>
-  <td colspan="2"><b>Pago de inscripción</b></td>
- </tr>
- <tr>
-  <td><b>Descripción:</b></td>
-  <td colspan="4">El pago de la inscripción tiene dos opciones: Pago electrónico o consignación bancaria</td>
- </tr>
-  <tr>
-  <td><b>Establecida por:</b></td>
-  <td colspan="4">Procesos Acádemicos</td>
- </tr>
- <tr>
-  <td><b>Alternativas:</b></td>
-  <td colspan="4"></td>
- </tr>
- <tr>
-  <td><b>Observaciones:</b></td>
-  <td colspan="4"></td>
- </tr>
-</table>
-<br>
-<table>
- <tr>
   <td><b>ID: RN-02</b></td>
   <td colspan="2"><b>Ingreso de estudiantes a la universidad</b></td>
  </tr>
