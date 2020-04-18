@@ -1,0 +1,1 @@
+Blueprint y footprint de integración
