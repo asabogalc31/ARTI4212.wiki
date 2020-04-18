@@ -27,4 +27,16 @@
         </ul>
     </li>
     <li><a href="https://bit.ly/2SdMcV1">Escenarios de interoperabilidad</a></li>
+    <li><a href="">Arquitectura TO-BE</a>
+        <ul>
+            <li><a href="https://bit.ly/3eqFGmO">Vista de procesos</a></li>
+            <li><a href="">Vista de aplicaciones</a></li>
+            <li><a href="">Vista de información</a></li>
+            <li><a href="">Vista de integración</a></li>
+        </ul>
+    </li>
+  <li><a href="">Decisiones arquitecturales</a></li>
+  <li><a href="">Blueprint y footprint de integración</a></li>
+  <li><a href="">Roadmap</a></li>
+  <li><a href="">Análisis de las inversiones requeridas y ROI</a></li>
 </ol>
