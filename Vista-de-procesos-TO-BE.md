@@ -25,7 +25,7 @@
                 permanente de actividades para la reducción de la deserción entre los estudiantes, las cuales inician en 
                 el proceso de admisiones e incluyen un monitoreo de los estudiantes a lo largo de toda su carrera.</p>
 <div align="center">
-             <img src="https://github.com/cajagobe/images/blob/master/Seguimiento%20a%20estudiantes.PNG">
+             <img src="https://github.com/cajagobe/images/blob/master/SegEstud.PNG">
 </div>
 	</div>
 	<div><h2>Proceso de Contratación</h2>
