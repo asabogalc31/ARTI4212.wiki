@@ -18,7 +18,7 @@
 	</div>
 	<div><h2>Proceso de Investigación</h2>
             <p align="justify">El proceso de investigación lo realizan los profesores con el aval de la oficina de proyectos con el ánimo de mantener los currículos actualizados y relevantes.</p>
-             <img src="https://github.com/cajagobe/images/blob/master/Investigaci%C3%B3n.PNG">
+             <img src="https://github.com/cajagobe/images/blob/master/InvestProy.PNG">
 	</div>
 	<div><h2>Seguimiento a Estudiantes</h2>
              <p align="justify">Uno de los procesos más relevantes en el qué hacer de la Universidad de los Alpes es la realización 
