@@ -13,7 +13,7 @@
 	</div>
 	<div><h2>Proceso de Matrícula</h2>
 <p align="justify">El proceso de matrícula es el conjunto de políticas, procedimientos y actividades, que permiten mantener la continuidad de los alumnos antiguos y el ingreso de alumnos nuevos, en el Sistema de Educación Oficial del País. </p><div align="center">
-             <img src="https://github.com/cajagobe/images/blob/master/Matricula.PNG" >
+             <img src="https://github.com/cajagobe/images/blob/master/Matric.PNG" >
 </div>
 	</div>
 	<div><h2>Proceso de Investigación</h2>
