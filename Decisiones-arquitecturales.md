@@ -1,5 +1,5 @@
 <ul>
-<li>Implementar un sistema de pagos en línea para las actividades culturales y las matrículas.</li>
+<li>Utilizar un único sistema de pagos en línea para las actividades culturales y las matrículas.</li>
 <li>Eliminar los flujos de información manuales o con archivos de texto plano, implementando arquitecturas de integración:
 <ol>
 <li>Crear una integración automáticas entre los bancos y SAP para la conciliación de pagos de matrículas.</li>
