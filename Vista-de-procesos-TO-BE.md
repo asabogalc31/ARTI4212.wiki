@@ -34,10 +34,10 @@
                 académico temporal. La contratación de personal administrativo es bastante similar a la contratación que 
                 se realiza en cualquier empresa.
              </p>
-             <img src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n.PNG">
+             <img src="https://github.com/cajagobe/images/blob/master/Contrat.PNG">
 	</div>
 	<div><h2>Proceso de contratación (Personal de apoyo)</h2>
             <p align="justify">Otro tipo de contratación es el que se aplica al personal para apoyo académico, el cual siempre se realiza de forma temporal y solamente se tienen en cuenta los estudiantes de la Universidad. Este personal incluye monitores para los cursos, monitores para salas de cómputo, asistentes de laboratorios, y personal de apoyo para eventos académicos. Este proceso es ligero por la cantidad de contrataciones de este tipo que se realizan durante las semanas iniciales de cada semestre.</p>
-             <img src="https://github.com/cajagobe/images/blob/master/Contrataci%C3%B3n%20(Personal%20apoyo%20acad%C3%A9mico).PNG">
+             <img src="https://github.com/cajagobe/images/blob/master/ContratPersonApoyo.PNG">
 	</div>
 </div>
