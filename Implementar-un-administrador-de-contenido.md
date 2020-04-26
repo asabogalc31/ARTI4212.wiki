@@ -1,0 +1,1 @@
+Implementar un administrador de contenido
