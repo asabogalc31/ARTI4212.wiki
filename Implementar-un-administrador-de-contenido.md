@@ -1,1 +1,1 @@
-Implementar un administrador de contenido
+<img src="https://bit.ly/2VBQkQb">
