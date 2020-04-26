@@ -5,7 +5,7 @@ En el documento, se utiliza la notación gráfica UML para construir un diagrama
 
 ## Gestión académica
 Las entidades para la gestión académica están centradas en el objeto **Programa**, del cual la Universidad de los Alpes tiene 23 instancias.
-<https://www.lucidchart.com/publicSegments/view/30b6e6aa-9963-4f2c-a647-6bf05919131f/image.png">
+<img url="https://www.lucidchart.com/publicSegments/view/30b6e6aa-9963-4f2c-a647-6bf05919131f/image.png">
 ### Business Analytics
 Los servicios de _inteligencia de negocio_ y _analytics_ requieren detalles sobre las matrículas que no se habían contemplado en la arquitectura de información inicial, para resolver algunas de las preguntas se incluyen los siguientes atributos y conceptos:
 * Se quiere conocer cuántos estudiantes tienen **Apoyo Financiero** y cuál es el tipo más utilizado. También, el impacto que tiene cada tipo de Apoyo Financiero sobre las matrículas.
