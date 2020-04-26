@@ -1,1 +1,1 @@
-Integración con otras Universidades
+<img src="https://bit.ly/3cKZqQs"/>
