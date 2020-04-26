@@ -1,1 +1,1 @@
-Pasarela pagos
+<img src="https://bit.ly/2VXck7g"/>
