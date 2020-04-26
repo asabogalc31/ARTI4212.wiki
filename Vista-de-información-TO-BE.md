@@ -9,8 +9,9 @@ Las entidades para la gestión académica están centradas en el objeto **Progra
 ### Business Analytics
 Los servicios de _inteligencia de negocio_ y _analytics_ requieren detalles sobre las matrículas que no se habían contemplado en la arquitectura de información inicial, para resolver algunas de las preguntas se incluyen los siguientes atributos y conceptos:
 * Se quiere conocer cuántos estudiantes tienen **Apoyo Financiero** y cuál es el tipo más utilizado. También, el impacto que tiene cada tipo de Apoyo Financiero sobre las matrículas.
+* Para poder ofrecer apoyo financiero de forma proactiva en el momento preciso, cuando un estudiante no ha realizado el pago y se acerca la fecha límite. 
 * Se espera identificar cuáles descuentos se aplican a las matrículas y qué valor representan a la universidad.
-* Se incluye el atributo devolución para identificar cuántas matrículas son restituidas.
+* Se incluye el atributo devolución para identificar cuántas matrículas se cancelan y son restituidas.
 * Uno de los reportes con mayor impacto es la comparación entre el costo de materias inscritas y el pago realizado por el estudiante, el objetivo es que las áreas encargadas oportunamente realicen la gestión necesaria para que ambos valores sean iguales.
 
 ## Investigación y proyectos
