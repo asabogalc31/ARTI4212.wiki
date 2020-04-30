@@ -29,3 +29,5 @@ Teniendo en cuenta que los estudiantes de los cursos masivos pueden homologar lo
 Las actividades de investigación y proyectos están dirigidas por la entidad <b>Profesor</b>, quienes son responsables de realizar estas actividades en la Universidad de los Alpes. No hay cambios con las iniciativas valoradas por la universidad.
 <img src="https://www.lucidchart.com/publicSegments/view/f7046e53-3a56-491b-9c25-d046d7ce9b6e/image.png">
 <h2>Soporte de la universidad</h2>
+La Universidad de los Alpes tiene otros procesos que debe realizar típicamente, a continuación una muestra significativa de la información involucrada. No hay cambios con las iniciativas valoradas por la universidad.
+<img src="https://www.lucidchart.com/publicSegments/view/da9e685d-b663-4ee3-9df7-ec6e4c53f0b6/image.png">
