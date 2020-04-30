@@ -19,6 +19,8 @@ Una de las principales preocupaciones de la Universidad de los Alpes es graduar 
 * Nivel de absentismo, calculado desde la asistencia a los cursos inscrito en sus matrículas.
 * Hallazgos de pares
 * Si tiene problemas financieros, responsabilidades familiares o condiciones médicas.
+### MOOCs (Massive Open Online Courses)
+Teniendo en cuenta que los estudiantes de los cursos masivos pueden homologar los créditos en algún programa de la universidad se incluyen los MOOCs entre los currículos.
 ## Investigación y proyectos
 Las actividades de investigación y proyectos están dirigidas por la entidad **Profesor**, quienes son responsables de realizar estas actividades en la Universidad de los Alpes.
 
