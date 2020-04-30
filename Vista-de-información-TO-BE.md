@@ -2,10 +2,10 @@
 A continuación, se presenta la estructura de información resaltando los conceptos y atributos nuevos que se requieren para satisfacer los motivadores de cambio de La Universidad de los Alpes. Para facilitar el entendimiento, se organizan las entidades y relaciones en vistas por proceso de negocio.
 <h2>Nomenclatura</h2>
 En el documento, se utiliza la notación gráfica UML para construir un diagrama de estructuras estático. En la siguiente imagen se presenta la nomenclatura de los elementos y relaciones utilizados.
-
+<img src="https://www.lucidchart.com/publicSegments/view/67fa4e62-9c5d-4c56-bca6-74aa6f691fda/image.png">
 <h2>Gestión académica</h2>
 Las entidades para la gestión académica están centradas en el objeto <b>Programa</b>, del cual la Universidad de los Alpes tiene 23 instancias.
-<img src="https://www.lucidchart.com/publicSegments/view/30b6e6aa-9963-4f2c-a647-6bf05919131f/image.png">
+<img src="https://www.lucidchart.com/publicSegments/view/67fa4e62-9c5d-4c56-bca6-74aa6f691fda/image.png">
 <h3>Business Analytics</h3>
 Los servicios de <i>inteligencia de negocio</i> y <i>analytics</i> requieren detalles sobre las matrículas que no se habían contemplado en la arquitectura de información inicial, para resolver algunas de las preguntas se incluyen los siguientes atributos y conceptos:
 <ul>
