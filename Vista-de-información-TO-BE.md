@@ -13,7 +13,12 @@ Los servicios de _inteligencia de negocio_ y _analytics_ requieren detalles sobr
 * Se espera identificar cuáles **Descuento**s se aplican a las matrículas y qué valor representan a la universidad.
 * Se incluye el atributo devolución para identificar cuántas matrículas se cancelan y son restituidas.
 * Uno de los reportes con mayor impacto es la comparación entre el costo de materias inscritas y el pago realizado por el estudiante, el objetivo es que las áreas encargadas oportunamente realicen la gestión necesaria para que ambos valores sean iguales.
-
+### Retention and Student Success
+Una de las principales preocupaciones de la Universidad de los Alpes es graduar exitosamente a sus estudiantes, entonces se estableción una estrategia de crear un sistema de **Consejeria** para apoyar los estudiantes en riesgo y se requiere dar seguimiento a la siguiente información que no se había tenido en cuenta:
+* Nivel de cumplimiento al currículo
+* Nivel de absentismo, calculado desde la asistencia a los cursos inscrito en sus matrículas.
+* Hallazgos de pares
+* Si tiene problemas financieros, responsabilidades familiares o condiciones médicas.
 ## Investigación y proyectos
 Las actividades de investigación y proyectos están dirigidas por la entidad **Profesor**, quienes son responsables de realizar estas actividades en la Universidad de los Alpes.
 
