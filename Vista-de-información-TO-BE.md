@@ -5,7 +5,7 @@ En el documento, se utiliza la notación gráfica UML para construir un diagrama
 <img src="https://www.lucidchart.com/publicSegments/view/58407219-5720-4bf9-b93a-4c11d814b78e/image.png">
 <h2>Gestión académica</h2>
 Las entidades para la gestión académica están centradas en el objeto <b>Programa</b>, del cual la Universidad de los Alpes tiene 23 instancias.
-<img src="https://www.lucidchart.com/publicSegments/view/67fa4e62-9c5d-4c56-bca6-74aa6f691fda/image.png">
+<img src="https://www.lucidchart.com/publicSegments/view/b4f3e41a-8181-484c-83bd-1d25b58cf410/image.png">
 <h3>Business Analytics</h3>
 Los servicios de <i>inteligencia de negocio</i> y <i>analytics</i> requieren detalles sobre las matrículas que no se habían contemplado en la arquitectura de información inicial, para resolver algunas de las preguntas se incluyen los siguientes atributos y conceptos:
 <ul>
@@ -26,6 +26,6 @@ Una de las principales preocupaciones de la Universidad de los Alpes es graduar 
 <h3>MOOCs (Massive Open Online Courses)</h3>
 Teniendo en cuenta que los estudiantes de los cursos masivos pueden homologar los créditos en algún programa de la universidad se incluyen los MOOCs entre los currículos.
 <h2>Investigación y proyectos</h2>
-Las actividades de investigación y proyectos están dirigidas por la entidad <b>Profesor</b>, quienes son responsables de realizar estas actividades en la Universidad de los Alpes.
-
+Las actividades de investigación y proyectos están dirigidas por la entidad <b>Profesor</b>, quienes son responsables de realizar estas actividades en la Universidad de los Alpes. No hay cambios con las iniciativas valoradas por la universidad.
+<img src="https://www.lucidchart.com/publicSegments/view/f7046e53-3a56-491b-9c25-d046d7ce9b6e/image.png">
 <h2>Soporte de la universidad</h2>
