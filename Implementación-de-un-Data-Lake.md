@@ -1,1 +1,1 @@
-Implementación de un Data Lake
+<img src="https://bit.ly/3cYbAFQ"/>
