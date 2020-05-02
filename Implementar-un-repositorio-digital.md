@@ -1,1 +1,2 @@
+<p>En esta integración se refleja el escenario cuando un usuario carga documentos a través de una aplicación y la manera en que se van a almacenar los documentos en un repositorio digital, para su posterior consulta.</p>
 <img src="https://bit.ly/2VBQkQb">
