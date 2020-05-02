@@ -1,2 +1,2 @@
 <p>Esta vista refleja el escenario en el que un funcionario de una universidad con convenio con la Universidad de los Alpes,  valida la autorización otorgada por parte de la Universidad de los Alpes para que un docente imparta clases o para aquellos estudiantes que desean tomar cursos en sus sedes.</p>
-<img src="https://bit.ly/2W1DXvZ"/>
+<img src="https://bit.ly/2SqTVPm"/>
