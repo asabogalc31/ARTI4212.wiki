@@ -143,7 +143,7 @@
 <table>
  <tr>
   <td><b>ID: RN-07</b></td>
-  <td colspan="2"><b>Nombre:</b></td>
+  <td colspan="2"><b>Calidad de la información</b></td>
  </tr>
  <tr>
   <td><b>Descripción:</b></td>
