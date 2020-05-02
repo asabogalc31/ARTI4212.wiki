@@ -14,7 +14,7 @@
 <li>Sistema de admisiones y Disciple</li>
 <li>Sistema de títulos y Disciple</li>
 </ol>
-Implementar una arquitectura de integración basada en el patrón Publisher & Suscriber para las entidad que se utilizan en las comunicaciones descritas anteriormente (ej. Estudiante, Profesor, Curso)
+Implementar una arquitectura de integración basada en el patrón Publisher & Suscriber para las entidades que se utilizan en las comunicaciones descritas anteriormente (ej. Estudiante, Profesor, Curso)
 </li>
 <li>En los centros de datos alternos en cada sede de la Universidad solo deben estar sistemas para el manejo de información local:
 <ol>
