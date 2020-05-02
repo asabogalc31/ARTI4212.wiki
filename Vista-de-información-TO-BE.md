@@ -5,7 +5,7 @@ En el documento, se utiliza la notación gráfica UML para construir un diagrama
 <img src="https://www.lucidchart.com/publicSegments/view/58407219-5720-4bf9-b93a-4c11d814b78e/image.png">
 <h2>Gestión académica</h2>
 Las entidades para la gestión académica están centradas en el objeto <b>Programa</b>, del cual la Universidad de los Alpes tiene 23 instancias.
-<img src="https://www.lucidchart.com/publicSegments/view/04e70d7f-0a46-4997-a405-a61647e1c31c/image.png">
+<img src="https://www.lucidchart.com/publicSegments/view/6287aaa7-ddf3-40b9-88f3-e2023cdd0189/image.png">
 <h3>Business Analytics</h3>
 Los servicios de <i>inteligencia de negocio</i> y <i>analytics</i> requieren detalles sobre las matrículas que no se habían contemplado en la arquitectura de información inicial, para resolver algunas de las preguntas se incluyen los siguientes atributos y conceptos:
 <ul>
