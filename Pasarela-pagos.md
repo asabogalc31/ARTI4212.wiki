@@ -1,1 +1,2 @@
+<p>Se representa la integración entre las aplicaciones de pago para eventos, semestres, cursos y demás con los servicios bancarios para efectuar el pago de las inscripciones y/o matrículas</p>
 <img src="https://bit.ly/3bUbRcB"/>
