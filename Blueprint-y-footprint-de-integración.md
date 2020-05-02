@@ -16,3 +16,5 @@ Se construyen tres footprints que definen las tecnologías requeridas para satis
 <img src="https://www.lucidchart.com/publicSegments/view/83ed87a0-c4e3-4c14-a56e-ef6e34790dea/image.png"> 
 <h2>Administrador de contenido</h2>
 <img src="https://www.lucidchart.com/publicSegments/view/456313c3-7219-4354-880f-75b1a2ac88a3/image.png">
+<h2>ESB</h2>
+<img src="https://www.lucidchart.com/publicSegments/view/186cff76-4edc-4ec7-be7c-0c9aa4ddbb45/image.png">
