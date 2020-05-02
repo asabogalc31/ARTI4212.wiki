@@ -120,7 +120,7 @@
 <table>
  <tr>
   <td><b>ID: RN-06</b></td>
-  <td colspan="2"><b>Nombre:</b></td>
+  <td colspan="2"><b>Gestión documental</b></td>
  </tr>
  <tr>
   <td><b>Descripción:</b></td>
