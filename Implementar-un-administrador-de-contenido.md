@@ -1,1 +1,2 @@
+<p>Se representa la integración entre el servicio en donde se debe tener almacenado el proyecto (independientemente del lenguaje con el que se haya desarrollado) a ser publicado por el gestor de contenido, este último soporta la publicación y administración de los sitios web de la Universidad de los Alpes.</p>
 <img src="https://bit.ly/3bUbRcB"/>
