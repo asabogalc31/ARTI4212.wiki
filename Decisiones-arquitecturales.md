@@ -14,12 +14,13 @@
 <li>Sistema de admisiones y Disciple</li>
 <li>Sistema de títulos y Disciple</li>
 </ol>
-Implementar una arquitectura de integración basada en el patrón Publisher & Suscriber para las entidades que se utilizan en las comunicaciones descritas anteriormente (ej. Estudiante, Profesor, Curso)
+Implementar una arquitectura de integración utilizando un Broker basada en el patrón Publisher & Suscriber para las entidades (ej. Estudiante, Profesor, Curso) que se utilizan en las comunicaciones descritas anteriormente.
 </li>
 <li>En los centros de datos alternos en cada sede de la Universidad solo deben estar sistemas para el manejo de información local:
 <ol>
 <li>Mastín: Control de acceso al campus</li>
 </ol>
 </li>
+<li>La publicación de páginas web solo se puede realizar a través del gestor de contenido que establezca el área de Tecnología. </li>
 <li>Toda compra nueva de infraestructura debe estar orientada a un modelo cloud</li>
 </ul>
