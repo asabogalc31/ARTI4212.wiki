@@ -1,1 +1,2 @@
+<p style="text-align: justify;">En esta vista se representa la integración entre la plataforma de cursos online y el sistema Disciple, con el fin de tener centralizada la información de todos los estudiantes tanto presenciales como virtuales en la misma aplicación para que esta información se pueda gestionar según las necesidades del negocio.</p>
 <img src="https://bit.ly/3aEkdUc"/>
