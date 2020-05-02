@@ -4,7 +4,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Incrementar la presencia de la universidad en otras regiones de Colombia, así como en países cercanos en Latinoamérica</td>
+  <td>M_01: Incrementar la presencia de la universidad en otras regiones de Colombia, así como en países cercanos en Latinoamérica</td>
   <td colspan="4">Incremento de las inscripciones de estudiantes en los diferentes programas académicos relacionados a Maestrías y Doctorados en un 30% mediante la apertura de nuevas sedes en otras regiones de Colombia, así como en países cercanos en Latinoamérica</td>
  </tr>
  <tr>
@@ -66,7 +66,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Incrementar la cantidad de cursos virtuales disponibles en la universidad</td>
+  <td>M_02: Incrementar la cantidad de cursos virtuales disponibles en la universidad</td>
   <td colspan="4">Migración del 5% de los programas de Maestría mediante la incorporación de cursos virtuales</td>
  </tr>
  <tr>
@@ -128,7 +128,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Permitir el pago de matrículas y eventos de forma electrónica desde los sitios web puestos a disposición por la Universidad</td>
+  <td>M_03: Permitir el pago de matrículas y eventos de forma electrónica desde los sitios web puestos a disposición por la Universidad</td>
   <td colspan="4">Recepción del 100% de las transacciones mediante los esquemas de pago en línea</td>
  </tr>
  <tr>
@@ -190,7 +190,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Reducir los costos de operación de la Unidad de Tecnología.</td>
+  <td>M_04: Reducir los costos de operación de la Unidad de Tecnología.</td>
   <td colspan="4">Disminución del OPEX en un 5% por medio de la automatización de la administración y despliegue de contenidos web.</td>
  </tr>
  <tr>
@@ -251,7 +251,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Minimizar la deserción de estudiantes en pregrado</td>
+  <td>M_05: Minimizar la deserción de estudiantes en pregrado</td>
   <td colspan="4">Reducir el número de deserción estudiantil en un 10% mediante la realización de análisis predictivos que permitan asegurar una estrategia a nivel institucional para asegurar el éxito de los estudiantes </td>
  </tr>
  <tr>
@@ -313,7 +313,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Permitir la publicación de artículos de investigación en Scienti e integrar el sistema con Publindex y Scopus para analizar el desempeño de los artículos publicados.</td>
+  <td>M_06: Permitir la publicación de artículos de investigación en Scienti e integrar el sistema con Publindex y Scopus para analizar el desempeño de los artículos publicados.</td>
   <td colspan="4">Reducir los tiempos de certificación para aumentar la capacidad operativa con la publicación de artículos dy generación de certificaciones de manera automática para cruzar información con Socrates. Además, integrar el sistema con Publindex y Scopus para poder incluir elementos como el factor de impacto y las citaciones en la medición de la actividad de los profesores.</td>
  </tr>
  <tr>
@@ -375,7 +375,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Incrementar el manejo de documentos digitales</td>
+  <td>M_07: Incrementar el manejo de documentos digitales</td>
   <td colspan="4">Reducción del uso de papel en un 30% mediante la digitalización del repositorio documental.</td>
  </tr>
  <tr>
