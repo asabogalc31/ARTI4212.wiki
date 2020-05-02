@@ -1,1 +1,2 @@
+<p>La integración de la automatización de los flujos de integración representa el proceso de la respuesta de un banco justo después de haber realizado el pago de un curso, matrícula u otro (ver <a href="https://bit.ly/2VSLUDC">Pasarela de pagos</a>), con la finalidad de actualizar el estado de un estudiante en el sistema SAP, sin necesidad de tener intervenciones manuales durante el proceso.</p>
 <img src="https://bit.ly/2x7GJXZ"/>
