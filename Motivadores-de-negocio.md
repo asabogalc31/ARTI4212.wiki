@@ -66,7 +66,7 @@
   <td colspan="4"><b>Descripción del motivador de negocio</b></td>
  </tr>
  <tr>
-  <td>Incrementar la cantidad de cursos en virtuales disponibles en la universidad</td>
+  <td>Incrementar la cantidad de cursos virtuales disponibles en la universidad</td>
   <td colspan="4">Migración del 5% de los programas de Maestría mediante la incorporación de cursos virtuales</td>
  </tr>
  <tr>
