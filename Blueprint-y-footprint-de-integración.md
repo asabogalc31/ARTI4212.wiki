@@ -11,3 +11,6 @@
 </ul>
 
 <h1>Footprint de integración</h1>
+Se construyen tres footprints que definen las tecnologías requeridas para satisfacer los flujos de integración descritos en los blueprints. Se construyen basados en los componentes de mediación: Primero, un ETL para la implementación del Data Lake; segundo, la administración de contenidos para la reducción de costos operativos; por último, un ESB que cubre la integración automática entre los demás servicios.
+## ETL
+<img src="https://www.lucidchart.com/publicSegments/view/83ed87a0-c4e3-4c14-a56e-ef6e34790dea/image.png"> 
