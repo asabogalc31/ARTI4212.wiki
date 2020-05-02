@@ -97,7 +97,7 @@
 <table>
  <tr>
   <td><b>ID: RN-05</b></td>
-  <td colspan="2"><b>Nombre:</b></td>
+  <td colspan="2"><b>Certificación de investigaciones</b></td>
  </tr>
  <tr>
   <td><b>Descripción: </b></td>
