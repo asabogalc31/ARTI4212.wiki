@@ -1,1 +1,2 @@
+<p>En esta integración se plantea la recolección de información a partir de diferentes aplicaciones que usa la Universidad de los Alpes para sus procesos, puesto que es necesario condensar o reunir la información de forma organizad para poder analizar y tomar decisiones tempranas, como por ejemplo la deserción estudiantil.</p>
 <img src="https://bit.ly/2Wvq09Z"/>
