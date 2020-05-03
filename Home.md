@@ -72,6 +72,7 @@ A continuación se muestra el contenido:</h4>
     </li>
   <li><a href="https://bit.ly/3alUPm4">Decisiones arquitecturales</a></li>
   <li><a href="https://bit.ly/2RIP8Z9">Blueprint y footprint de integración</a></li>
+  <li><a href="https://bit.ly/3f7Oajf">Justificación</a></li>
   <li><a href="https://bit.ly/3akIH4I">Roadmap</a></li>
   <li><a href="https://bit.ly/34TBdVy">Análisis de las inversiones requeridas y ROI</a></li>
 </ul>
