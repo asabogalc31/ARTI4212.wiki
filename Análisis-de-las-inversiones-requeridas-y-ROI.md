@@ -9,4 +9,4 @@ Se debieron realizar algunos supuestos para definir los costos que se tendrán a
 <h2>Inversión</h2>
 La inversión se clasifica en dos grandes categorías: tecnología y servicios.
 <h3>Tecnología</h3>
-Con las alianzas generads se tendrá un aproximado de 1600 estudiantes remotos, por lo que se hace necesario adquirir licencias de VPN para asegurar su acceso a las aplicaciones de la universidad. Teniendo en cuenta costos de referencia de industria se estima una inversión de $248´000,000 COP.
+Con las alianzas generadas se tendrá un aproximado de 1600 estudiantes remotos, por lo que se hace necesario adquirir licencias de VPN para asegurar su acceso a las aplicaciones de la universidad. Teniendo en cuenta el <a href="https://www.avoxi.com/blog/vpn-solution-cost/">costo de referencia de industria</a> se estima una inversión de $248´000,000 COP.
