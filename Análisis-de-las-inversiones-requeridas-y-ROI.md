@@ -9,7 +9,11 @@ Se debieron realizar algunos supuestos para definir los costos que se tendrán a
 <h2>Inversión</h2>
 La inversión se clasifica en dos grandes categorías: tecnología y servicios.
 <h3>Tecnología</h3>
-Con las alianzas generadas se tendrá un aproximado de 1600 estudiantes remotos, por lo que se hace necesario adquirir licencias de VPN para asegurar su acceso a las aplicaciones de la universidad. Teniendo en cuenta el <a href="https://www.avoxi.com/blog/vpn-solution-cost/">costo de referencia de industria</a> se estima una inversión de $248'000,000 COP distribuido durante los tres años.<br><br>
-Además, hay que desarrollar integraciones entre las herramientas de acceso físico de las universidades, se estima una inversión anual de 75'000,000 COP que cubre 75 días de dos expertos cada año para lograrlo.
+Con las alianzas generadas se tendrá un aproximado de 1700 estudiantes remotos, por lo que se hace necesario adquirir licencias de VPN para asegurar su acceso a las aplicaciones de la universidad. Teniendo en cuenta el <a href="https://www.avoxi.com/blog/vpn-solution-cost/">costo de referencia de industria</a> se estima una inversión de $248'000,000 COP distribuido durante los tres años.<br><br>
+Además, hay que desarrollar integraciones entre las herramientas de acceso físico de las universidades, se estima una inversión anual de 87'000,000 COP que cubre 75 días de dos expertos cada año para lograrlo.
 <h3>Servicios</h3>
 Finalmente, se considera una inversión de 135'000,000 COP para una consultora que asesore a la Universidad de los Alpes en la negociación de las alianzas con otras universidades.
+<h2>Riesgos y costos </h2>
+La información de riesgos y costos se calcula a partir del 3% de crecimiento anual de la <a href="https://planeacion.uniandes.edu.co/en/universidad-en-cifras/universidad-en-cifras">cantidad de estudiantes de pregrado y maestría de una universidad</a> similar, es decir 558 estudiantes nuevos por alianzas al año.
+<h3>Riesgos</h3>
+Se tiene un costo de oportunidad de 17,000M COP por los pagos de matrículas que se generarían con la implementación del proyecto, y se esperaría que se logren estos ingresos progresivamente durante los tres años de la ejecución. En la matriz con el detalle se específica este concepto como un riesgo con probabilidad de 100% sin el proyecto.
