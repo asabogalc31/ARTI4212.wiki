@@ -6,3 +6,7 @@ Se debieron realizar algunos supuestos para definir los costos que se tendrán a
 <li>Se espera que la Universidad de los Alpes tenga un crecimiento de 3% de estudiantes por año con las alianzas.</li>
 <li>Se deben pagar viáticos a los profesores de la Universidad de los Alpes por sus viajes a las universidades aliadas.</li>
 </ul>
+## Inversión
+La inversión se clasifica en dos grandes categorías: tecnología y servicios.
+### Tecnología
+Con las alianzas generads se tendrá un aproximado de 1600 estudiantes remotos, por lo que se hace necesario adquirir licencias de VPN para asegurar su acceso a las aplicaciones de la universidad. Teniendo en cuenta costos de referencia de industria se estima una inversión de $248´000,000 COP.
