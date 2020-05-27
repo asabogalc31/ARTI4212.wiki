@@ -17,3 +17,7 @@ Finalmente, se considera una inversión de 135'000,000 COP para una consultora q
 La información de riesgos y costos se calcula a partir del 3% de crecimiento anual de la <a href="https://planeacion.uniandes.edu.co/en/universidad-en-cifras/universidad-en-cifras">cantidad de estudiantes de pregrado y maestría de una universidad</a> similar, es decir 558 estudiantes nuevos por alianzas al año.
 <h3>Riesgos</h3>
 Se tiene un costo de oportunidad de 17,000M COP por los pagos de matrículas que se generarían con la implementación del proyecto, y se esperaría que se logren estos ingresos progresivamente durante los tres años de la ejecución. En la matriz con el detalle se específica este concepto como un riesgo con probabilidad de 100% sin el proyecto.
+<h3>Costos</h3>
+Se contemplan unos costos por la operación de las sedes internas de 209,300M COP tomando como referencia una <a href="https://vde.uniandes.edu.co/images/esal/7EstadosfinancierosUniandes2018.pdf">universidad de tamaño similar</a>, estos costos se mantendrán con la implementación del proyecto. Las alianzas van a generar unos costos adicionales estimados en 10,059M COP relacionados con los viáticos de los profesores y 20% de beneficio para las universidades aliadas.
+<h2>ROI</h2>
+Teniendo en cuenta la evaluación financiera descrita (ver detalle) se calcula una relación de beneficio/costo de 3.47 por lo que este proyecto se considera muy rentable para la Universidad de los Alpes. 
