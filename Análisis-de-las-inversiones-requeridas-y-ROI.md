@@ -1,12 +1,12 @@
-# Expansión geográfica académica mediante alianzas con universidades
-## Supuestos
+<h1>Expansión geográfica académica mediante alianzas con universidades</h1>
+<h2>Supuestos</h2>
 Se debieron realizar algunos supuestos para definir los costos que se tendrán anualmente y los beneficios, se deben tener en cuenta para la interpretación de las inversiones:
 <ul>
 <li>La Universidad de los Alpes se asocia con seis universidades durante los siguientes tres años.</li>
 <li>Se espera que la Universidad de los Alpes tenga un crecimiento de 3% de estudiantes por año con las alianzas.</li>
 <li>Se deben pagar viáticos a los profesores de la Universidad de los Alpes por sus viajes a las universidades aliadas.</li>
 </ul>
-## Inversión
+<h2>Inversión</h2>
 La inversión se clasifica en dos grandes categorías: tecnología y servicios.
-### Tecnología
+<h3>Tecnología</h3>
 Con las alianzas generads se tendrá un aproximado de 1600 estudiantes remotos, por lo que se hace necesario adquirir licencias de VPN para asegurar su acceso a las aplicaciones de la universidad. Teniendo en cuenta costos de referencia de industria se estima una inversión de $248´000,000 COP.
