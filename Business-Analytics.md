@@ -6,7 +6,12 @@ Se debieron realizar algunos supuestos para definir el enfoque de la inversión 
 <li>La Universidad de los Alpes tiene unos gastos operativos similares a los reportados por la Universidad de los Andes en 2018.</li>
 </ul>
 <h2>Inversión</h2>
+La inversión de este proyecta contempla tres grandes iniciativas que la Unidad Tecnológica definió como objetivos:
+<ol>
+<li><b>Integrar la información en un punto único:</b> Para implementar una bodega institucional con información histórica </li>
+<li><b>Calidad y gobierno de datos:</b> Se calcula que 111'600,000 para la implementación de un modelo canónico para la bodega de datos, que contempla tres expertos durante seis meses.</li>
 
+</ol>
 <h2>Riesgos y costos </h2>
 
 <h3>Riesgos</h3>
