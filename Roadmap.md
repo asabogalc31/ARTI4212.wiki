@@ -1,1 +1,1 @@
-<img src="https://drive.google.com/file/d/1-09OK-6qXk6BA0Vz1VSYy-bPsiJ1zMAB/view?usp=sharing"/>
+<img src="https://app.lucidchart.com/publicSegments/view/6699a602-a9d0-4cd1-8090-c2d1571a149a/image.png"/>
