@@ -74,5 +74,13 @@ A continuación se muestra el contenido:</h4>
   <li><a href="https://bit.ly/2RIP8Z9">Blueprint y footprint de integración</a></li>
   <li><a href="https://bit.ly/3f7Oajf">Justificación</a></li>
   <li><a href="https://bit.ly/3akIH4I">Roadmap</a></li>
-  <li><a href="https://bit.ly/34TBdVy">Análisis de las inversiones requeridas y ROI</a></li>
+  <li><a href="https://bit.ly/34TBdVy">Análisis de las inversiones requeridas y ROI</a>
+      <ul>
+      <li><a href="https://bit.ly/2B6pw2X">Expansión geográfica académica mediante Universidades</li>
+      <li><a href="https://bit.ly/2TJA3Y6">Gestor de Contenido (Cloud)</li>
+      <li><a href="https://bit.ly/3elfglv">Transformación Digital</li>
+      <li><a href="https://bit.ly/2TF2er6">Business Analytics</li>
+      <li><a href="https://bit.ly/2X2FtiY">Integración Interna/Externa</li>
+    </ul>
+  </li>
 </ul>
