@@ -80,7 +80,6 @@ A continuación se muestra el contenido:</h4>
       <li><a href="https://bit.ly/2TJA3Y6">Gestor de Contenido (Cloud)</li>
       <li><a href="https://bit.ly/3elfglv">Transformación Digital</li>
       <li><a href="https://bit.ly/2TF2er6">Business Analytics</li>
-      <li><a href="https://bit.ly/2X2FtiY">Integración Interna/Externa</li>
     </ul>
   </li>
 </ul>
