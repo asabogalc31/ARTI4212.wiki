@@ -52,4 +52,5 @@ Otro riesgo corresponde al costo de oportunidad de los seminarios y eventos no a
 
 Teniendo en cuenta la evaluación financiera descrita se calcula una relación de beneficio/costo de 4.68 por lo que este proyecto se considera muy rentable para la Universidad de los Alpes.
 
+Link del documento
 <a href="https://github.com/asabogalc31/ARTI4212/blob/master/Template%20EvaluacionFinanciera%20-%20Proyecto%20Transformacion%20Digital.xlsx">Evaluación financiera-proyecto transformación digital</a>
